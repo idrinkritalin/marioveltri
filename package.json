@@ -1,7 +1,7 @@
 {
   "name": "boilerplate.com",
   "version": "1.0.0",
-  "description": "boilerplate",
+  "description": "Boilerplate starter for Next.js + TS + ESLint + Prettier + scss",
   "private": true,
   "author": "idrinkritalin",
   "license": "MIT",
