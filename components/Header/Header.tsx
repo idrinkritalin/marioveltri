@@ -26,7 +26,9 @@ export const Header = () => {
         <div className={styles.navigation}>
           <Link href="/">
             <a href="/">
-              <p className={classnames(router.pathname === '/' && styles.active)}>
+              <p
+                className={classnames(router.pathname === '/' && styles.active)}
+              >
                 Home
               </p>
             </a>
@@ -36,7 +38,11 @@ export const Header = () => {
           </a>
           <Link href="/portfolio">
             <a href="/portfolio">
-              <p className={classnames(router.pathname === '/portfolio' && styles.active)}>
+              <p
+                className={classnames(
+                  router.pathname === '/portfolio' && styles.active
+                )}
+              >
                 Portfolio
               </p>
             </a>
