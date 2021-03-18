@@ -1,4 +1,4 @@
-@import './colors';
+@import './_variables.scss';
 
 html,
 body {
@@ -13,19 +13,41 @@ a {
   text-decoration: none;
 }
 
+a:focus {
+  outline: 1px solid $accent;
+}
+
+a:hover {
+  transition: all 0.3s ease-in;
+  color: $accent-hover;
+}
+
 * {
   box-sizing: border-box;
 }
 
-h1 {
+h1,
+h2,
+h3 {
   margin: 0;
   line-height: 1.15;
-  font-size: 4rem;
   text-align: center;
 }
 
-a:focus {
-  outline: 1px solid $gold;
+h1 {
+  font-size: $h1;
+}
+
+h2 {
+  font-size: $h2;
+}
+
+h3 {
+  font-size: $h3;
+}
+
+p {
+  font-size: $p;
 }
 
 .cursorPointer {

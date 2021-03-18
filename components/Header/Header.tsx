@@ -33,9 +33,6 @@ export const Header = () => {
               </p>
             </a>
           </Link>
-          <a href="/">
-            <p>About</p>
-          </a>
           <Link href="/portfolio">
             <a href="/portfolio">
               <p
@@ -47,12 +44,6 @@ export const Header = () => {
               </p>
             </a>
           </Link>
-          <a href="/">
-            <p>Skills</p>
-          </a>
-          <a href="/">
-            <p>Contacts</p>
-          </a>
         </div>
       </Container>
     </header>

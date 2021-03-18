@@ -1,13 +1,9 @@
-@import '@styles/_colors.scss';
+@import '@styles/variables.scss';
 
 .wrapper {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-}
-
-.logo {
-  color: red;
+  justify-content: space-between;
 }
 
 .navigation {
@@ -23,12 +19,6 @@
 }
 
 .active {
-  font-weight: bold;
-  color: $gold;
-}
-
-@media (min-width: 768px) {
-  .wrapper {
-    justify-content: space-between;
-  }
+  font-weight: 700;
+  color: $accent;
 }
