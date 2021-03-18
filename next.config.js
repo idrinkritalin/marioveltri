@@ -4,7 +4,8 @@ const withImages = require('next-images')
 
 const nextConfiguration = {
   env: {
-    EXAMPLE: process.env.EXAMPLE,
+    CONTENTFUL_SPACE_ID: process.env.CONTENTFUL_SPACE_ID,
+    CONTENTFUL_API_KEY: process.env.CONTENTFUL_API_KEY,
   },
   pageExtensions: ['ts', 'tsx'],
 }
