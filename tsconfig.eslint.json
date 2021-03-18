@@ -8,6 +8,7 @@
     "utils",
     ".eslintrc.json",
     "next-env.d.ts",
-    "*.config.*"
+    "*.config.*",
+    "definitions.d.ts",
   ]
 }
