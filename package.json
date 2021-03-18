@@ -9,6 +9,7 @@
     "dev": "next -p 4000",
     "build": "next build",
     "start": "next start",
+    "preinstall": "npm run commit:pre",
     "ts": "tsc --noEmit",
     "lint": "eslint --fix .",
     "format": "prettier --write --ignore-unknown .",
