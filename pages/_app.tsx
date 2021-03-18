@@ -1,11 +1,13 @@
 import Head from 'next/head'
 import { Header } from '@components/Header/Header'
 import { AppProps } from 'next/app'
+import { GoogleFonts } from "next-google-fonts"
 import '@styles/globals.scss'
 
 const App = ({ Component, pageProps }: AppProps) => {
   return (
     <>
+      <GoogleFonts href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;700&display=swap" />
       <Head>
         <title>Mario Veltri</title>
       </Head>
