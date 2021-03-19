@@ -1,0 +1,33 @@
+@import '@styles/variables.scss';
+
+.footer {
+  color: $total-white;
+  background-color: $black;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.text,
+.contacts {
+  text-align: left;
+  flex-basis: 40%;
+
+  h3 {
+    color: $accent;
+  }
+}
+
+.icons {
+  margin-top: 16px;
+
+  .icon {
+    margin-right: 8px;
+  }
+}
+
+.icon path:hover {
+  fill: $accent;
+}
