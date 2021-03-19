@@ -19,19 +19,3 @@ export const fetchEntries = async () => {
     return null
   }
 }
-
-export const fetchFilteredEntries = async (filter) => {
-  try {
-    const entries = await client.getEntries()
-    if (!entries.items) {
-      console.error(`Error fetching entries`)
-      return null
-    }
-    entries.items.filter((item) => {
-      return item.fields.category === filter
-    })
-  } catch (err) {
-    console.error('Error fetching from Contentful', err)
-    return null
-  }
-}

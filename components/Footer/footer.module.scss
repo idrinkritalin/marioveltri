@@ -21,16 +21,13 @@
 }
 
 .icons {
-  margin-top: 10px;
+  margin-top: 16px;
 
   .icon {
-    margin-right: 6px;
+    margin-right: 8px;
   }
 }
 
 .icon path:hover {
   fill: $accent;
-}
-
-@media (max-width: 768px) {
 }
