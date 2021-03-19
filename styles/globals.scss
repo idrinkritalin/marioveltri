@@ -31,7 +31,6 @@ h2,
 h3 {
   margin: 0;
   line-height: 1.15;
-  text-align: center;
 }
 
 h1 {
@@ -52,4 +51,17 @@ p {
 
 .cursorPointer {
   cursor: pointer;
+}
+
+.screenReader {
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+  word-wrap: normal !important;
 }

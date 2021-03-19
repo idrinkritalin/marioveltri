@@ -7,12 +7,14 @@ import styles from '../Header/header.module.scss'
 
 export const Header = () => {
   const router = useRouter()
+  const isHomePage: boolean = router.pathname === '/'
   return (
     <header>
-      <Container additionalStyles={[styles.wrapper]}>
+      <Container additionalStyles={styles.wrapper}>
         <div className={styles.logo}>
           <Link href="/">
             <a href="/">
+              <p className="screenReader">Mario Veltri</p>
               <Image
                 src="/logo.png"
                 alt="Mario Veltri logo"
@@ -26,13 +28,14 @@ export const Header = () => {
         <div className={styles.navigation}>
           <Link href="/">
             <a href="/">
-              <p
-                className={classnames(router.pathname === '/' && styles.active)}
-              >
-                Home
-              </p>
+              <p>Home</p>
             </a>
           </Link>
+          {isHomePage && (
+            <a href="/">
+              <p>About</p>
+            </a>
+          )}
           <Link href="/portfolio">
             <a href="/portfolio">
               <p
@@ -44,6 +47,16 @@ export const Header = () => {
               </p>
             </a>
           </Link>
+          {isHomePage && (
+            <>
+              <a href="/">
+                <p>Skills</p>
+              </a>
+              <a href="/">
+                <p>Contacts</p>
+              </a>
+            </>
+          )}
         </div>
       </Container>
     </header>

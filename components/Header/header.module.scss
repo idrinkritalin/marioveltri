@@ -3,7 +3,12 @@
 .wrapper {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: center;
+}
+
+.logo {
+  flex-basis: 100%;
+  text-align: center;
 }
 
 .navigation {
@@ -21,4 +26,15 @@
 .active {
   font-weight: 700;
   color: $accent;
+}
+
+@media (min-width: 768px) {
+  .wrapper {
+    justify-content: space-between;
+  }
+
+  .logo {
+    flex-basis: inherit;
+    text-align: inherit;
+  }
 }

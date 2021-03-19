@@ -4,12 +4,12 @@ import styles from '../Container/container.module.scss'
 
 interface ContainerProps {
   children: ReactNode
-  additionalStyles?: string[]
+  additionalStyles?: string
 }
 
 export const Container = ({ children, additionalStyles }: ContainerProps) => {
   return (
-    <div className={classnames(styles.wrapper, ...additionalStyles)}>
+    <div className={classnames(styles.wrapper, additionalStyles)}>
       {children}
     </div>
   )

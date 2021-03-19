@@ -1,5 +1,6 @@
 import Head from 'next/head'
 import { Header } from '@components/Header/Header'
+import { Footer } from '@components/Footer/Footer'
 import { AppProps } from 'next/app'
 import { GoogleFonts } from 'next-google-fonts'
 import '@styles/globals.scss'
@@ -15,7 +16,7 @@ const App = ({ Component, pageProps }: AppProps) => {
       <main>
         <Component {...pageProps} />
       </main>
-      <footer>Footer</footer>
+      <Footer />
     </>
   )
 }
