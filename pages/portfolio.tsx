@@ -1,12 +1,13 @@
+import { motion } from 'framer-motion'
 import { fetchEntries } from '@utils'
 
 const Portfolio = (props) => {
   return (
-    <section>
+    <motion.section exit={{ opacity: 0 }}>
       {props.item.map((item, key) => {
         return <p key={key}>{item.title}</p>
       })}
-    </section>
+    </motion.section>
   )
 }
 

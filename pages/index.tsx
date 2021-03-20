@@ -1,6 +1,8 @@
+import { motion } from 'framer-motion'
+
 const Home = () => {
   return (
-    <section>
+    <motion.section exit={{ opacity: 0 }}>
       <h1>h1</h1>
       <h2>h2</h2>
       <h3>h3</h3>
@@ -14,7 +16,7 @@ const Home = () => {
         aliquam. Orci varius natoque penatibus et magnis dis parturient montes,
         nascetur ridiculus mus.
       </p>
-    </section>
+    </motion.section>
   )
 }
 
