@@ -12,7 +12,7 @@ export const Hero = () => {
         objectFit="cover"
         quality={80}
       />
-      <Container>
+      <Container additionalStyles={'flex'}>
         <div className={styles.content}>
           <h1>TAILORED DESIGN SOLUTIONS</h1>
           <p className={styles.description}>
