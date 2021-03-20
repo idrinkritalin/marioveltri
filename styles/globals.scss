@@ -65,8 +65,9 @@ p {
   color: $white;
 }
 
-.flex {
+.fullFlex {
   display: flex;
+  height: 100%;
 }
 
 .cursorPointer {
