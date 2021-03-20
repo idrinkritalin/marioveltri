@@ -1,0 +1,23 @@
+@import '@styles/variables.scss';
+
+.wrapper {
+  position: relative;
+  height: 80vh;
+}
+
+.content {
+  position: relative;
+  color: $white;
+  padding-top: 15vh;
+  width: 100%;
+}
+
+.description {
+  margin: 30px 0;
+}
+
+@media (min-width: 768px) {
+  .content {
+    width: 40vw;
+  } 
+}

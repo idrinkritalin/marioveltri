@@ -15,12 +15,12 @@ export const Header = () => {
   const [isMenuOpen, setMenuOpen] = useState(false)
   const isHomePage: boolean = router.pathname === '/'
   const navVariants = {
-    hidden: { display: 'none', x: -50, opacity: 0 },
+    hidden: { display: 'none', x: -100, opacity: 0 },
     visible: { x: 0, opacity: 1 },
   }
 
   return (
-    <header>
+    <header className={styles.header}>
       <Container additionalStyles={styles.wrapper}>
         <div className={styles.logo}>
           <Link href="/">

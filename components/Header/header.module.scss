@@ -1,5 +1,9 @@
 @import '@styles/variables.scss';
 
+.header {
+  background-color: $white;
+}
+
 .wrapper {
   display: flex;
   flex-wrap: wrap;
@@ -11,6 +15,7 @@
   order: 2;
   flex-basis: 100%;
   justify-content: inherit;
+  margin-top: 10px;
 
   a {
     margin-right: 20px;
@@ -38,6 +43,7 @@
 @media (min-width: 768px) {
   .navigation {
     flex-basis: auto;
+    margin-top: 0;
   }
 
   .menu {

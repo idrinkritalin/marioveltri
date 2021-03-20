@@ -3,11 +3,11 @@ import { fetchEntries } from '@utils/contentful'
 
 const Portfolio = (props) => {
   return (
-    <motion.section exit={{ opacity: 0 }}>
+    <motion.main exit={{ opacity: 0 }}>
       {props.item.map((item, key) => {
         return <p key={key}>{item.title}</p>
       })}
-    </motion.section>
+    </motion.main>
   )
 }
 

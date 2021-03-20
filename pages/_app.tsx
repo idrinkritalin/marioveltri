@@ -14,11 +14,9 @@ const App = ({ Component, pageProps, router }: AppProps) => {
         <title>Mario Veltri</title>
       </Head>
       <Header />
-      <main>
-        <AnimatePresence exitBeforeEnter>
-          <Component key={router.route} {...pageProps} />
-        </AnimatePresence>
-      </main>
+      <AnimatePresence exitBeforeEnter>
+        <Component key={router.route} {...pageProps} />
+      </AnimatePresence>
       <Footer />
     </>
   )
