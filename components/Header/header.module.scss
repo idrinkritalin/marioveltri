@@ -3,16 +3,14 @@
 .wrapper {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-}
-
-.logo {
-  flex-basis: 100%;
-  text-align: center;
+  justify-content: space-between;
 }
 
 .navigation {
   display: flex;
+  order: 2;
+  flex-basis: 100%;
+  justify-content: inherit;
 
   a {
     margin-right: 20px;
@@ -23,18 +21,26 @@
   }
 }
 
+.menu {
+  align-self: center;
+  order: 1;
+}
+
+.mobile {
+  justify-content: center;
+}
+
 .active {
   font-weight: 700;
   color: $accent;
 }
 
 @media (min-width: 768px) {
-  .wrapper {
-    justify-content: space-between;
+  .navigation {
+    flex-basis: auto;
   }
 
-  .logo {
-    flex-basis: inherit;
-    text-align: inherit;
+  .menu {
+    display: none;
   }
 }

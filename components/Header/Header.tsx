@@ -1,13 +1,24 @@
+import { useState } from 'react'
 import { useRouter } from 'next/router'
 import classnames from 'classnames'
+import { motion } from 'framer-motion'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Container } from '@components/Container/Container'
+import { HeaderMenu } from './HeaderMenu'
+import { useWindowSize } from '@utils/useWindowSize'
 import styles from '../Header/header.module.scss'
 
 export const Header = () => {
   const router = useRouter()
+  const windowWidth = useWindowSize().width
+  const [isMenuOpen, setMenuOpen] = useState(false)
   const isHomePage: boolean = router.pathname === '/'
+  const navVariants = {
+    hidden: { display: 'none', x: -50, opacity: 0 },
+    visible: { x: 0, opacity: 1 },
+  }
+
   return (
     <header>
       <Container additionalStyles={styles.wrapper}>
@@ -25,7 +36,16 @@ export const Header = () => {
             </a>
           </Link>
         </div>
-        <div className={styles.navigation}>
+        <motion.nav
+          className={classnames(
+            styles.navigation,
+            !isHomePage && styles.mobile
+          )}
+          initial={windowWidth <= 768 && 'hidden'}
+          animate={windowWidth <= 768 && isMenuOpen ? 'visible' : 'hidden'}
+          variants={windowWidth <= 768 && navVariants}
+          transition={{ duration: 0.6 }}
+        >
           <Link href="/">
             <a href="/">
               <p>Home</p>
@@ -57,7 +77,11 @@ export const Header = () => {
               </a>
             </>
           )}
-        </div>
+        </motion.nav>
+        <HeaderMenu
+          isOpen={isMenuOpen}
+          onClick={() => setMenuOpen(!isMenuOpen)}
+        />
       </Container>
     </header>
   )

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { fetchEntries } from '@utils'
+import { fetchEntries } from '@utils/contentful'
 
 const Portfolio = (props) => {
   return (
