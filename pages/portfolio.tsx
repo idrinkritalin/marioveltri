@@ -1,13 +1,17 @@
 import { motion } from 'framer-motion'
 import { fetchEntries } from '@utils/contentful'
+import { Container } from '@components/Container/Container'
+import styles from '@styles/portfolio.module.scss'
 
 const Portfolio = (props) => {
   return (
-    <motion.main exit={{ opacity: 0 }}>
-      {props.item.map((item, key) => {
-        return <p key={key}>{item.title}</p>
-      })}
-    </motion.main>
+    <motion.section className={styles.portfolio} exit={{ opacity: 0 }}>
+      <Container>
+        {props.item.map((item, key) => {
+          return <p key={key}>{item.title}</p>
+        })}
+      </Container>
+    </motion.section>
   )
 }
 

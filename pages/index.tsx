@@ -3,9 +3,9 @@ import { Hero } from '@components/Hero/Hero'
 
 const Home = () => {
   return (
-    <motion.main exit={{ opacity: 0 }}>
+    <motion.section exit={{ opacity: 0 }}>
       <Hero />
-    </motion.main>
+    </motion.section>
   )
 }
 

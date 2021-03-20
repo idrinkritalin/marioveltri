@@ -10,16 +10,18 @@ export const Hero = () => {
         src="/hero.jpg"
         layout="fill"
         objectFit="cover"
-        quality={75}
+        quality={80}
       />
       <Container>
         <div className={styles.content}>
           <h1>TAILORED DESIGN SOLUTIONS</h1>
           <p className={styles.description}>
-            All services needed by yourself or your company to push your image to
-            the next level: logo, adv, webdesign, illustrations and so on…
+            All services needed by yourself or your company to push your image
+            to the next level: logo, adv, webdesign, illustrations and so on…
           </p>
-          <a href='/' className='linkAsBtn'>TELL ME MORE</a>
+          <a href="/" className="linkAsBtn">
+            TELL ME MORE
+          </a>
         </div>
       </Container>
     </section>
