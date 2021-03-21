@@ -5,7 +5,7 @@ import { About } from '@components/About/About'
 
 const Home = () => {
   return (
-    <motion.main transition={{ duration: 1 }} exit={{ opacity: 0 }}>
+    <motion.main transition={{ delay: 0.5 }} exit={{ opacity: 0 }}>
       <Hero />
       <About />
       <Services />
