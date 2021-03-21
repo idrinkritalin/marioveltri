@@ -1,0 +1,45 @@
+@import '@styles/variables.scss';
+
+.wrapper {
+  position: relative;
+  background-color: $background-section;
+}
+
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.card {
+  flex-basis: 100%;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  box-shadow: 0 12px 61px 11px rgba(0, 0, 0, 0.07),
+    0 14px 20px -9px rgba(0, 0, 0, 0.15);
+}
+
+.card:last-child {
+  margin-bottom: 0;
+}
+
+.image {
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+.title {
+  text-align: center;
+  padding: 20px 40px;
+}
+
+@media (min-width: 768px) {
+  .services {
+    flex-wrap: nowrap;
+  }
+
+  .card {
+    flex-basis: 30%;
+    margin-bottom: 0;
+  }
+}

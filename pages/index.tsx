@@ -1,11 +1,15 @@
 import { motion } from 'framer-motion'
 import { Hero } from '@components/Hero/Hero'
+import { Services } from '@components/Services/Services'
+import { About } from '@components/About/About'
 
 const Home = () => {
   return (
-    <motion.section exit={{ opacity: 0 }}>
+    <motion.main exit={{ opacity: 0 }}>
       <Hero />
-    </motion.section>
+      <About />
+      <Services />
+    </motion.main>
   )
 }
 

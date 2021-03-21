@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useRouter } from 'next/router'
 import classnames from 'classnames'
 import { motion } from 'framer-motion'
+import AnchorLink from 'react-anchor-link-smooth-scroll'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Container } from '@components/Container/Container'
@@ -20,12 +21,12 @@ export const Header = () => {
   }
 
   return (
-    <header className={styles.header}>
+    <header id='header' className={styles.header}>
       <Container additionalStyles={styles.wrapper}>
         <div className={styles.logo}>
           <Link href="/">
             <a href="/">
-              <p className="screenReader">Mario Veltri</p>
+              <h1 className="screenReader">Mario Veltri</h1>
               <Image
                 src="/logo.png"
                 alt="Mario Veltri logo"
@@ -47,34 +48,23 @@ export const Header = () => {
           transition={{ duration: 0.6 }}
         >
           <Link href="/">
-            <a href="/">
-              <p>Home</p>
-            </a>
+            <a href="/">Home</a>
           </Link>
-          {isHomePage && (
-            <a href="/">
-              <p>About</p>
-            </a>
-          )}
+          {isHomePage && <AnchorLink href="#about">About</AnchorLink>}
           <Link href="/portfolio">
-            <a href="/portfolio">
-              <p
-                className={classnames(
-                  router.pathname === '/portfolio' && styles.active
-                )}
-              >
-                Portfolio
-              </p>
+            <a
+              href="/portfolio"
+              className={classnames(
+                router.pathname === '/portfolio' && styles.active
+              )}
+            >
+              Portfolio
             </a>
           </Link>
           {isHomePage && (
             <>
-              <a href="/">
-                <p>Skills</p>
-              </a>
-              <a href="/">
-                <p>Contacts</p>
-              </a>
+              <AnchorLink href="#skills">Skills</AnchorLink>
+              <AnchorLink href="#about">Contacts</AnchorLink>
             </>
           )}
         </motion.nav>

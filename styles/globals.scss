@@ -1,4 +1,5 @@
 @import './_variables.scss';
+@import './buttons.scss';
 
 html,
 body {
@@ -57,12 +58,13 @@ p {
   text-decoration: none;
   box-sizing: border-box;
   display: block;
-  width: max-content;
   font-weight: bold;
 }
 
 .linkAsBtn:hover {
   color: $white;
+  background-color: $accent-hover;
+  transition: all 0.3 ease-in;
 }
 
 .fullFlex {

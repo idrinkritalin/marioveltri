@@ -1,10 +1,12 @@
 import Image from 'next/image'
+import classnames from 'classnames'
+import AnchorLink from 'react-anchor-link-smooth-scroll'
 import { Container } from '@components/Container/Container'
 import styles from './hero.module.scss'
 
 export const Hero = () => {
   return (
-    <section className={styles.wrapper}>
+    <section id="hero" className={styles.wrapper}>
       <Image
         alt="Hero"
         src="/hero.jpg"
@@ -19,9 +21,12 @@ export const Hero = () => {
             All services needed by yourself or your company to push your image
             to the next level: logo, adv, webdesign, illustrations and so on…
           </p>
-          <a href="/" className="linkAsBtn">
+          <AnchorLink
+            href="#hero"
+            className={classnames('linkAsBtn', 'button')}
+          >
             TELL ME MORE
-          </a>
+          </AnchorLink>
         </div>
       </Container>
     </section>

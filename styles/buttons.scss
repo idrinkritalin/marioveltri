@@ -1,0 +1,11 @@
+.button {
+  width: 100%;
+  color: $white;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .button {
+    width: max-content;
+  }
+}
