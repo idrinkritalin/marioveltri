@@ -21,7 +21,7 @@ export const Header = () => {
   }
 
   return (
-    <header id='header' className={styles.header}>
+    <header id="header" className={styles.header}>
       <Container additionalStyles={styles.wrapper}>
         <div className={styles.logo}>
           <Link href="/">
