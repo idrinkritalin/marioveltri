@@ -22,7 +22,7 @@ export const Hero = () => {
             to the next level: logo, adv, webdesign, illustrations and so on…
           </p>
           <AnchorLink
-            href="#hero"
+            href="#projects"
             className={classnames('linkAsBtn', 'button')}
           >
             TELL ME MORE

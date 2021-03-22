@@ -58,7 +58,7 @@ export const Header = () => {
           {isHomePage && (
             <>
               <AnchorLink href="#skills">Skills</AnchorLink>
-              <AnchorLink href="#about">Contacts</AnchorLink>
+              <AnchorLink href="#contacts">Contacts</AnchorLink>
             </>
           )}
         </motion.nav>
