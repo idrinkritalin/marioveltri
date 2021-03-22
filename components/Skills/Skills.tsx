@@ -25,6 +25,7 @@ export const Skills = () => {
           </p>
           <a
             href="/mario_veltri_resume.pdf"
+            target="_blank"
             className={classnames('linkAsBtn', 'button')}
           >
             DOWNLOAD CV
