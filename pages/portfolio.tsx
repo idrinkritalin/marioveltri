@@ -7,9 +7,9 @@ const Portfolio = (props) => {
   return (
     <motion.main
       className={styles.portfolio}
-      exit={{ x: -2000 }}
-      initial={{ x: 2000 }}
-      animate={{ x: 0 }}
+      exit={{ opacity: 0 }}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
       transition={{ duration: 1 }}
     >
       <Container>
