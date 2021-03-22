@@ -7,7 +7,11 @@ interface ProgressBarProps {
   isVisible: boolean
 }
 
-export const ProgressBar = ({ title, completed, isVisible }: ProgressBarProps) => {
+export const ProgressBar = ({
+  title,
+  completed,
+  isVisible,
+}: ProgressBarProps) => {
   return (
     <div className={styles.container}>
       <p className={styles.title}>{title}</p>

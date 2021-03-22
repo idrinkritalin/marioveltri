@@ -19,18 +19,3 @@ export const fetchEntries = async () => {
     return null
   }
 }
-
-export const fetchResume = async () => {
-  try {
-    const entries = await client.getEntries()
-    if (!entries) {
-      console.error(`Error fetching resume`)
-      return null
-    }
-    return entries
-  } catch (err) {
-    console.error('Error fetching from Contentful', err)
-    return null
-  }
-}
-
