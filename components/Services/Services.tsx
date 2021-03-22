@@ -20,7 +20,7 @@ export const Services = () => {
     {
       title: 'CG Pipeline and VFX',
       text:
-        'I offer support service and workforce for the following tasks inside a CG/VFX production pipeline',
+        'I offer support service and workforce for the following tasks inside a CG/VFX production pipeline.',
       image: 'vg_pipeline.jpg',
     },
   ]
