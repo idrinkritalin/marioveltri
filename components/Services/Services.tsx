@@ -1,5 +1,4 @@
 import classnames from 'classnames'
-import TrackVisibility from 'react-on-screen'
 import { Container } from '@components/Container/Container'
 import { Card } from './Card'
 import styles from './services.module.scss'

@@ -13,7 +13,7 @@ export const Card = ({ title, text, image }: CardProps) => {
   const [, setPositionY] = useState<number>(0)
 
   scrollYProgress.onChange((y) => setPositionY(y))
-  const yPosAnim = useTransform(scrollYProgress, [0, 1], [10, -100])
+  const yPosAnim = useTransform(scrollYProgress, [0, 1], [-20, -150])
 
   return (
     <div className={styles.card}>
