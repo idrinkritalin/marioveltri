@@ -7,6 +7,7 @@
 
 .wrapper {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
 }
 
@@ -30,4 +31,15 @@
 
 .icon path:hover {
   fill: $accent;
+}
+
+.copyright {
+  flex-basis: 100%;
+  border-top: $sub 1px solid;
+  margin-top: 10px;
+}
+
+.idr {
+  font-size: 12px;
+  margin-top: 10px;
 }

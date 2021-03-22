@@ -3,8 +3,8 @@ import { useRouter } from 'next/router'
 import classnames from 'classnames'
 import { motion } from 'framer-motion'
 import AnchorLink from 'react-anchor-link-smooth-scroll'
-import Image from 'next/image'
 import Link from 'next/link'
+import { IconLogo } from '@components/Icons/IconLogo'
 import { Container } from '@components/Container/Container'
 import { HeaderMenu } from './HeaderMenu'
 import { useWindowSize } from '@utils/useWindowSize'
@@ -16,8 +16,8 @@ export const Header = () => {
   const [isMenuOpen, setMenuOpen] = useState(false)
   const isHomePage: boolean = router.pathname === '/'
   const navVariants = {
-    hidden: { display: 'none', x: -100, opacity: 0 },
-    visible: { x: 0, opacity: 1 },
+    hidden: { height: 0, x: -500, opacity: 0 },
+    visible: { height: 30, x: 0, opacity: 1 },
   }
 
   return (
@@ -27,13 +27,7 @@ export const Header = () => {
           <Link href="/">
             <a href="/">
               <h1 className="screenReader">Mario Veltri</h1>
-              <Image
-                src="/logo.png"
-                alt="Mario Veltri logo"
-                priority
-                width={180}
-                height={51}
-              />
+              <IconLogo />
             </a>
           </Link>
         </div>
@@ -42,10 +36,10 @@ export const Header = () => {
             styles.navigation,
             !isHomePage && styles.mobile
           )}
-          initial={windowWidth <= 768 && 'hidden'}
+          initial={windowWidth <= 768 && !isMenuOpen && 'hidden'}
           animate={windowWidth <= 768 && isMenuOpen ? 'visible' : 'hidden'}
           variants={windowWidth <= 768 && navVariants}
-          transition={{ duration: 0.6 }}
+          transition={{ duration: 0.8 }}
         >
           <Link href="/">
             <a href="/">Home</a>
