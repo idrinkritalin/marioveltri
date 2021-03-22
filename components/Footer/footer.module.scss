@@ -9,12 +9,15 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  padding-top: 20px;
+  padding-bottom: 20px;
 }
 
 .text,
 .contacts {
   text-align: left;
   flex-basis: 40%;
+  margin: 20px 0;
 
   h3 {
     color: $accent;
@@ -41,5 +44,5 @@
 
 .idr {
   font-size: 12px;
-  margin-top: 10px;
+  margin: 10px 0 0 0;
 }

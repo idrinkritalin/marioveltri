@@ -1,13 +1,15 @@
 @import '@styles/variables.scss';
 
 .header {
-  background-color: $white;
+  background-color: $total-white;
 }
 
 .wrapper {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  padding-top: 10px;
+  padding-bottom: 10px;
 }
 
 .navigation {
