@@ -5,7 +5,13 @@ import styles from '@styles/portfolio.module.scss'
 
 const Portfolio = (props) => {
   return (
-    <motion.main className={styles.portfolio} exit={{ opacity: 0 }}>
+    <motion.main
+      className={styles.portfolio}
+      exit={{ x: -2000 }}
+      initial={{ x: 2000 }}
+      animate={{ x: 0 }}
+      transition={{ duration: 1 }}
+    >
       <Container>
         {props.item.map((item, key) => {
           return <p key={key}>{item.title}</p>

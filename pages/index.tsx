@@ -8,7 +8,12 @@ import { Contacts } from '@components/Contacts/Contacts'
 
 const Home = () => {
   return (
-    <motion.main exit={{ opacity: 0 }}>
+    <motion.main
+      exit={{ x: 2000 }}
+      initial={{ x: 2000 }}
+      animate={{ x: 0 }}
+      transition={{ duration: 1 }}
+    >
       <Hero />
       <Services />
       <About />

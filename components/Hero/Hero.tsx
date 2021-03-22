@@ -11,8 +11,9 @@ export const Hero = () => {
         alt="Hero"
         src="/hero.jpg"
         layout="fill"
+        priority
         objectFit="cover"
-        quality={80}
+        quality={70}
       />
       <Container additionalStyles={'fullFlex'}>
         <div className={styles.content}>
