@@ -1,26 +1,41 @@
 @import '@styles/variables.scss';
 
+.header {
+  background-color: $total-white;
+}
+
 .wrapper {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-}
-
-.logo {
-  flex-basis: 100%;
-  text-align: center;
+  justify-content: space-between;
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
 }
 
 .navigation {
   display: flex;
+  order: 2;
+  flex-basis: 100%;
+  justify-content: inherit;
+  margin-top: 10px;
 
   a {
     margin-right: 20px;
+    align-self: center;
   }
 
   a:last-child {
     margin-right: 0;
   }
+}
+
+.menu {
+  align-self: center;
+  order: 1;
+}
+
+.mobile {
+  justify-content: center;
 }
 
 .active {
@@ -29,12 +44,12 @@
 }
 
 @media (min-width: 768px) {
-  .wrapper {
-    justify-content: space-between;
+  .navigation {
+    flex-basis: auto;
+    margin-top: 0;
   }
 
-  .logo {
-    flex-basis: inherit;
-    text-align: inherit;
+  .menu {
+    display: none;
   }
 }

@@ -1,0 +1,47 @@
+@import '@styles/variables.scss';
+
+.wrapper {
+  position: relative;
+  background-color: $total-white;
+}
+
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-top: 10px;
+}
+
+.bio {
+  flex-basis: 100%;
+}
+
+.title {
+  font-size: $h1;
+}
+
+.image {
+  margin-top: 20px;
+  flex-basis: 100%;
+  text-align: center;
+}
+
+.pre {
+  color: $accent;
+  margin-bottom: 6px;
+}
+
+@media (min-width: 768px) {
+  .about {
+    flex-wrap: nowrap;
+  }
+
+  .bio {
+    flex-basis: 50%;
+    align-self: center;
+  }
+
+  .image {
+    flex-basis: 40%;
+  }
+}

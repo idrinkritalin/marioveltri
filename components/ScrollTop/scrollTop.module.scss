@@ -1,0 +1,15 @@
+@import '@styles/variables.scss';
+
+.scrollTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: $accent;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+}
+
+.icon {
+  display: block;
+}

@@ -1,9 +1,11 @@
 @import './_variables.scss';
+@import './buttons.scss';
 
 html,
 body {
   padding: 0;
   margin: 0;
+  background-color: $total-black;
   font-family: -apple-system, 'Work Sans', BlinkMacSystemFont, Segoe UI, Roboto,
     Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
 }
@@ -30,23 +32,48 @@ h1,
 h2,
 h3 {
   margin: 0;
-  line-height: 1.15;
 }
 
 h1 {
   font-size: $h1;
+	line-height: 0.9;
+  text-transform: uppercase;
 }
 
 h2 {
   font-size: $h2;
+	line-height: 1.1;
 }
 
 h3 {
   font-size: $h3;
+	line-height: 1.2;
 }
 
 p {
   font-size: $p;
+  line-height: 1.7;
+}
+
+.linkAsBtn {
+  padding: 10px 30px;
+  border: none;
+  background-color: $accent;
+  text-decoration: none;
+  box-sizing: border-box;
+  display: block;
+  font-weight: bold;
+}
+
+.linkAsBtn:hover {
+  color: $total-white;
+  background-color: $accent-hover;
+  transition: all 0.3 ease-in;
+}
+
+.fullFlex {
+  display: flex;
+  height: 100%;
 }
 
 .cursorPointer {

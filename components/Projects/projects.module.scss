@@ -1,0 +1,29 @@
+@import '@styles/variables.scss';
+
+.wrapper {
+  position: relative;
+  background-color: $total-white;
+}
+
+.divider {
+  background-color: $total-black;
+  text-align: center;
+
+  .pre {
+    color: $accent;
+  }
+
+  .title {
+    color: $total-white;
+    font-size: $h1;
+  }
+}
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+}

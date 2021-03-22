@@ -2,18 +2,21 @@
 
 .footer {
   color: $total-white;
-  background-color: $black;
+  background-color: $total-black;
 }
 
 .wrapper {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
+  padding-bottom: 10px;
 }
 
 .text,
 .contacts {
   text-align: left;
   flex-basis: 40%;
+  margin: 20px 0;
 
   h3 {
     color: $accent;
@@ -30,4 +33,15 @@
 
 .icon path:hover {
   fill: $accent;
+}
+
+.copyright {
+  flex-basis: 100%;
+  border-top: $sub 1px solid;
+  margin-top: 10px;
+}
+
+.idr {
+  font-size: 12px;
+  margin: 10px 0 0 0;
 }

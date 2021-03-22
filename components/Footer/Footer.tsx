@@ -36,6 +36,16 @@ export const Footer = () => {
             </a>
           </div>
         </div>
+        <div className={styles.copyright}>
+          <p className={styles.idr}>
+            made with{' '}
+            <span aria-label="heart emoji" role="img">
+              ❤️
+            </span>{' '}
+            from <a href="www.idrinrkitalin.it">idrinkritalin.it</a> - Copyright
+            © 2021 All rights reserved
+          </p>
+        </div>
       </Container>
     </footer>
   )
