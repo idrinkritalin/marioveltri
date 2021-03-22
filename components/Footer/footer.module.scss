@@ -2,15 +2,13 @@
 
 .footer {
   color: $total-white;
-  background-color: $black;
+  background-color: $total-black;
 }
 
 .wrapper {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  padding-top: 20px !important;
-  padding-bottom: 20px !important;
 }
 
 .text,
