@@ -32,9 +32,9 @@ export const About = () => {
           <Image
             alt="Mario Veltri"
             src={`/mario_veltri.jpg`}
-            layout="responsive"
-            width={430}
-            height={646}
+            layout="fixed"
+            width={333}
+            height={500}
           />
         </div>
       </Container>

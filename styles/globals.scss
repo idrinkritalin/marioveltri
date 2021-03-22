@@ -32,19 +32,22 @@ h1,
 h2,
 h3 {
   margin: 0;
-  line-height: 1.15;
 }
 
 h1 {
   font-size: $h1;
+	line-height: 0.9;
+  text-transform: uppercase;
 }
 
 h2 {
   font-size: $h2;
+	line-height: 1.1;
 }
 
 h3 {
   font-size: $h3;
+	line-height: 1.2;
 }
 
 p {
