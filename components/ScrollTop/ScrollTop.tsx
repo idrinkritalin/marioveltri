@@ -13,7 +13,7 @@ export const ScrollTop = () => {
     <motion.div
       className={styles.scrollTop}
       initial={{ x: 200 }}
-      animate={offsetY > 0.5 ? { x: 0, rotate: 360 } : { x: 200, rotate: 0 }}
+      animate={offsetY > 0.1 ? { x: 0, rotate: 360 } : { x: 200, rotate: 0 }}
       transition={{ duration: 1 }}
     >
       <AnchorLink href="#header" className={styles.icon}>

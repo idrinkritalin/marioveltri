@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion'
 import { Hero } from '@components/Hero/Hero'
 import { Services } from '@components/Services/Services'
 import { Projects } from '@components/Projects/Projects'
@@ -8,14 +7,14 @@ import { Contacts } from '@components/Contacts/Contacts'
 
 const Home = () => {
   return (
-    <motion.main exit={{ opacity: 0 }}>
+    <main>
       <Hero />
       <Services />
       <About />
       <Projects />
       <Skills />
       <Contacts />
-    </motion.main>
+    </main>
   )
 }
 
