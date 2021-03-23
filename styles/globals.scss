@@ -6,8 +6,8 @@ body {
   padding: 0;
   margin: 0;
   background-color: $total-white;
-  font-family: 'Bitter', BlinkMacSystemFont, Segoe UI, Roboto,
-    Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  font-family: 'Bitter', BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu,
+    Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
 }
 
 a {
@@ -32,14 +32,15 @@ h1,
 h2,
 h3 {
   margin: 0;
-  font-family: 'Work Sans', BlinkMacSystemFont, Segoe UI, Roboto,
-    Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  font-family: 'Work Sans', BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu,
+    Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
 }
 
 h1 {
   font-size: $h1;
   line-height: 0.9;
   text-transform: uppercase;
+  font-weight: 800;
 }
 
 h2 {
@@ -65,8 +66,8 @@ p {
   box-sizing: border-box;
   display: block;
   font-weight: bold;
-  font-family: 'Work Sans', BlinkMacSystemFont, Segoe UI, Roboto,
-    Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  font-family: 'Work Sans', BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu,
+    Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
 }
 
 .linkAsBtn:hover {

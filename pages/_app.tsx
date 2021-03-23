@@ -9,13 +9,13 @@ import '@styles/globals.scss'
 const App = ({ Component, pageProps }: AppProps) => {
   return (
     <>
-      <GoogleFonts href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@600;700&display=swap" />
+      <GoogleFonts href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@800&display=swap" />
       <GoogleFonts href="https://fonts.googleapis.com/css2?family=Bitter&display=swap" />
       <Head>
         <title>Mario Veltri</title>
       </Head>
       <Header />
-        <Component {...pageProps} />
+      <Component {...pageProps} />
       <ScrollTop />
       <Footer />
     </>

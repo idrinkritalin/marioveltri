@@ -1,12 +1,15 @@
 import Image from 'next/image'
 import classnames from 'classnames'
+import { useViewportScroll, motion, useTransform } from 'framer-motion'
 import AnchorLink from 'react-anchor-link-smooth-scroll'
 import { Container } from '@components/Container/Container'
 import styles from './hero.module.scss'
 
 export const Hero = () => {
+  const { scrollY } = useViewportScroll()
+  const y = useTransform(scrollY, [100, 600], [0, 200])
   return (
-    <section id="hero" className={styles.wrapper}>
+    <motion.section id="hero" className={styles.wrapper} style={{ y }}>
       <Image
         alt="Hero"
         src="/hero.jpg"
@@ -30,6 +33,6 @@ export const Hero = () => {
           </AnchorLink>
         </div>
       </Container>
-    </section>
+    </motion.section>
   )
 }
