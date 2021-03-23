@@ -14,7 +14,7 @@ export const ProgressBar = ({
 }: ProgressBarProps) => {
   return (
     <div className={styles.container}>
-      <p className={styles.title}>{title}</p>
+      <h3 className={styles.title}>{title}</h3>
       <p className={styles.percentage}>{completed}%</p>
       <div className={styles.progressBar}>
         <motion.div
