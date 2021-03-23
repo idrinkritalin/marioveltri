@@ -6,14 +6,28 @@ const client = require('contentful').createClient({
   accessToken,
 })
 
-export const fetchEntries = async () => {
+export const fetchPortfolioItems = async () => {
   try {
-    const entries = await client.getEntries()
-    if (!entries.items) {
-      console.error(`Error fetching entries`)
+    const res = await client.getEntries()
+    if (!res.items) {
+      console.error(`Error fetching items`)
       return null
     }
-    return entries.items
+    return res.items
+  } catch (err) {
+    console.error('Error fetching from Contentful', err)
+    return null
+  }
+}
+
+export const fetchPortfolioItem = async (id: string) => {
+  try {
+    const res = await client.getEntry(id)
+    if (!res) {
+      console.error(`Error fetching item`)
+      return null
+    }
+    return res
   } catch (err) {
     console.error('Error fetching from Contentful', err)
     return null

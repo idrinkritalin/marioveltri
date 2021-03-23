@@ -1,15 +1,13 @@
-import classnames from 'classnames'
-import { Container } from '@components/Container/Container'
 import { Divider } from './Divider'
+import { MasonryWrapper } from '@components/Masonry/MasonryWrapper'
 import styles from './projects.module.scss'
+import { PortfolioItems } from '@types'
 
-export const Projects = () => {
+export const Projects = ({ items }: PortfolioItems) => {
   return (
     <section id="projects" className={styles.wrapper}>
       <Divider />
-      <Container additionalStyles={classnames(styles.projects)}>
-        <p>masonry</p>
-      </Container>
+      <MasonryWrapper items={items} />
     </section>
   )
 }

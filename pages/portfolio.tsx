@@ -1,12 +1,12 @@
-import { fetchEntries } from '@utils/contentful'
+import { fetchPortfolioItems } from '@utils/contentful'
 import { Container } from '@components/Container/Container'
 import styles from '@styles/portfolio.module.scss'
 
-const Portfolio = (props) => {
+const Portfolio = ({ items }) => {
   return (
     <main className={styles.portfolio}>
       <Container>
-        {props.item.map((item, key) => {
+        {items.map((item, key) => {
           return <p key={key}>{item.title}</p>
         })}
       </Container>
@@ -15,14 +15,14 @@ const Portfolio = (props) => {
 }
 
 export async function getStaticProps() {
-  const res = await fetchEntries()
-  const item = await res.map((item) => {
+  const res = await fetchPortfolioItems()
+  const items = await res.map((item) => {
     return item.fields
   })
 
   return {
     props: {
-      item,
+      items,
     },
   }
 }
