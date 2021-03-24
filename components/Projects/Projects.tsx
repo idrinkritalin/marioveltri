@@ -5,6 +5,7 @@ import styles from './projects.module.scss'
 import { PortfolioItems } from '@types'
 
 export const Projects = ({ items }: PortfolioItems) => {
+  const MAX_ITEMS = 6
   return (
     <section id="projects" className={styles.wrapper}>
       <Divider />
@@ -12,13 +13,17 @@ export const Projects = ({ items }: PortfolioItems) => {
         breakpointCols={{
           default: 3,
           992: 2,
+          768: 1,
         }}
-        className={styles.grid}
-        columnClassName={styles.column}
+        className="masonryGrid"
+        columnClassName="masonryColumn"
       >
-        {items.map((item, i) => (
-          <PortfolioItem item={item} key={i} />
-        ))}
+        {items.map((item, i) => {
+          if (i >= MAX_ITEMS) {
+            return null
+          }
+          return <PortfolioItem item={item} key={i} />
+        })}
       </Masonry>
     </section>
   )

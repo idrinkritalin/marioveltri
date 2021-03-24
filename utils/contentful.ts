@@ -1,3 +1,5 @@
+import { Categories } from "@types"
+
 const space = process.env.CONTENTFUL_SPACE_ID
 const accessToken = process.env.CONTENTFUL_API_KEY
 
@@ -28,6 +30,20 @@ export const fetchPortfolioItem = async (id: string) => {
       return null
     }
     return res
+  } catch (err) {
+    console.error('Error fetching from Contentful', err)
+    return null
+  }
+}
+
+export const fetchPortfolioCategory = async (category: Categories) => {
+  try {
+    const res = await client.getEntries({ 'fields.category': category })
+    if (!res.items) {
+      console.error(`Error fetching items`)
+      return null
+    }
+    return res.items
   } catch (err) {
     console.error('Error fetching from Contentful', err)
     return null

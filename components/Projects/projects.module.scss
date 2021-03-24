@@ -24,19 +24,3 @@
   flex-wrap: wrap;
   justify-content: space-between;
 }
-
-// Masonry
-.grid {
-  display: flex;
-  width: auto;
-}
-
-.column {
-  flex: 1 0 auto;
-  -webkit-flex: 1 0 auto;
-  -ms-flex: 1 0 auto;
-  background-clip: padding-box;
-}
-
-.column > div {
-}

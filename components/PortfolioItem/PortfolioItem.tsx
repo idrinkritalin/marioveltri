@@ -11,13 +11,13 @@ interface PortfolioItemProps {
 export const PortfolioItem = ({ item }: PortfolioItemProps) => {
   const { title, description, coverImage } = item.fields
   const userAgent = useUserAgent()
-  const maxDescriptionCharacters = 200
+  const MAX_DESC_CHARACTERS = 200
   return (
     <div className={styles.item}>
-      <Link href={item.id}>
+      <Link href={`item/${item.id}`}>
         <a
           className={classnames(!userAgent.isSafari && styles.marginFix)}
-          href={item.id}
+          href={`item/${item.id}`}
         >
           <div className={styles.overlay}></div>
           <img
@@ -30,10 +30,10 @@ export const PortfolioItem = ({ item }: PortfolioItemProps) => {
             <p>
               {description.content[0].content[0].value.substring(
                 0,
-                maxDescriptionCharacters
+                MAX_DESC_CHARACTERS
               )}
               {description.content[0].content[0].value.length >
-                maxDescriptionCharacters && '...'}
+                MAX_DESC_CHARACTERS && '...'}
             </p>
           </div>
         </a>

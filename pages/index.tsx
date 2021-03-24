@@ -5,6 +5,7 @@ import { Projects } from '@components/Projects/Projects'
 import { Skills } from '@components/Skills/Skills'
 import { About } from '@components/About/About'
 import { Contacts } from '@components/Contacts/Contacts'
+import { GetStaticProps } from 'next'
 import { PortfolioItems } from '@types'
 
 const Home = ({ items }: PortfolioItems) => {
@@ -20,7 +21,7 @@ const Home = ({ items }: PortfolioItems) => {
   )
 }
 
-export async function getStaticProps() {
+export const getStaticProps: GetStaticProps = async () => {
   const res = await fetchPortfolioItems()
   const items = await res.map((item) => {
     return {
