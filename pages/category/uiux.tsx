@@ -1,15 +1,15 @@
-// import { fetchPortfolioCategory } from '@utils/contentful'
-// import { shuffleArray } from '@utils/shuffleArray'
+import { fetchPortfolioCategory } from '@utils/contentful'
+import { shuffleArray } from '@utils/shuffleArray'
 import { Container } from '@components/Container/Container'
 import { Filters } from '@components/Filters/Filters'
 import Masonry from 'react-masonry-css'
 import { PortfolioItem } from '@components/PortfolioItem/PortfolioItem'
 import styles from '@styles/portfolio.module.scss'
-// import { GetStaticProps } from 'next'
+import { GetStaticProps } from 'next'
 import { Categories, PortfolioItem as PortfolioItemType } from '@types'
 
 const Uiux = ({ items }) => {
-  // const shuffledItems = shuffleArray(items)
+  const shuffledItems = shuffleArray(items)
   return (
     <main className={styles.portfolio}>
       <Container>
@@ -31,7 +31,7 @@ const Uiux = ({ items }) => {
           className="masonryGrid"
           columnClassName="masonryColumn"
         >
-          {[].map((item, i) => {
+          {shuffledItems.map((item, i) => {
             return <PortfolioItem item={item as PortfolioItemType} key={i} />
           })}
         </Masonry>
@@ -40,7 +40,7 @@ const Uiux = ({ items }) => {
   )
 }
 
-/* export const getStaticProps: GetStaticProps = async () => {
+export const getStaticProps: GetStaticProps = async () => {
   const res = await fetchPortfolioCategory(Categories.UIUX)
   const items = await res.map((item) => {
     return {
@@ -51,9 +51,9 @@ const Uiux = ({ items }) => {
 
   return {
     props: {
-      items
+      items,
     },
   }
 }
- */
+
 export default Uiux

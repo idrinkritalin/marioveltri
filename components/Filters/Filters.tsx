@@ -1,3 +1,5 @@
+import Link from 'next/link'
+import classnames from 'classnames'
 import styles from './filters.module.scss'
 import { Categories } from '@types'
 
@@ -10,7 +12,16 @@ export const Filters = ({ categories, activeCategory }: FiltersProps) => {
   return (
     <div className={styles.filters}>
       {categories.map((category, i) => (
-        <p key={i}>{category}</p>
+        <Link key={i} href={category}>
+          <a
+            className={classnames(
+              activeCategory === category ? styles.isActive : styles.isNotActive
+            )}
+            href={category}
+          >
+            {category}
+          </a>
+        </Link>
       ))}
     </div>
   )
