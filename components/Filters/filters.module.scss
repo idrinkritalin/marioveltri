@@ -3,8 +3,8 @@
 .filters {
   display: flex;
   width: 100%;
-  justify-content: space-between;
-  margin-bottom: 40px;
+  justify-content: space-evenly;
+  margin-bottom: 20px;
   text-transform: uppercase;
 
   a {
@@ -36,5 +36,6 @@
 @media (min-width: 768px) {
   .filters {
     width: 200px;
+    justify-content: space-between;
   }
 }
