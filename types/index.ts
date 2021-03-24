@@ -6,34 +6,37 @@ export enum Categories {
 }
 
 export interface PortfolioItem {
-  title: string
-  description: {
-    content: Array<{ content: { value: string } }>
-  }
-  coverImage: {
-    fields: {
-      file: {
-        url: string
+  id: string
+  fields: {
+    title: string
+    description: {
+      content: Array<{ content: { value: string } }>
+    }
+    coverImage: {
+      fields: {
+        file: {
+          url: string
+        }
       }
     }
-  }
-  image?: {
-    fields: {
-      file: {
-        url: string
+    image?: {
+      fields: {
+        file: {
+          url: string
+        }
       }
     }
-  }
-  video?: {
-    fields: {
-      file: {
-        url: string
+    video?: {
+      fields: {
+        file: {
+          url: string
+        }
       }
     }
+    client: string
+    website: string
+    category: Array<Categories>
   }
-  client: string
-  website: string
-  category: Array<Categories>
 }
 
 export interface PortfolioItems {

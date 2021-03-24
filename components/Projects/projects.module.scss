@@ -25,5 +25,18 @@
   justify-content: space-between;
 }
 
-@media (min-width: 768px) {
+// Masonry
+.grid {
+  display: flex;
+  width: auto;
+}
+
+.column {
+  flex: 1 0 auto;
+  -webkit-flex: 1 0 auto;
+  -ms-flex: 1 0 auto;
+  background-clip: padding-box;
+}
+
+.column > div {
 }

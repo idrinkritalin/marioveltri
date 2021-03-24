@@ -23,7 +23,10 @@ const Home = ({ items }: PortfolioItems) => {
 export async function getStaticProps() {
   const res = await fetchPortfolioItems()
   const items = await res.map((item) => {
-    return item.fields
+    return {
+      id: item.sys.id,
+      fields: item.fields,
+    }
   })
 
   return {

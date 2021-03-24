@@ -7,17 +7,17 @@
 }
 
 .item {
-  a {
+  .marginFix {
     display: flex;
   }
 
   a:focus {
-    border: 3px solid $accent;
+    border: 1px solid $accent;
   }
 }
 
 .overlay {
-  background: rgba(0, 0, 0, 0.7);
+  background: rgba(0, 0, 0, 0.8);
   position: absolute;
   height: 100%;
   width: 100%;
@@ -48,11 +48,7 @@
   top: 50%;
   left: 50%;
   opacity: 0;
-  -webkit-transform: translate(-50%, -50%);
-  -moz-transform: translate(-50%, -50%);
   transform: translate(-50%, -50%);
-  -webkit-transition: all 0.3s ease-in-out 0s;
-  -moz-transition: all 0.3s ease-in-out 0s;
   transition: all 0.3s ease-in-out 0s;
 }
 
