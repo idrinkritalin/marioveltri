@@ -14,10 +14,10 @@ export const PortfolioItem = ({ item }: PortfolioItemProps) => {
   const MAX_DESC_CHARACTERS = 200
   return (
     <div className={styles.item}>
-      <Link href={`item/${item.id}`}>
+      <Link href={`/item/${item.id}`}>
         <a
           className={classnames(!userAgent.isSafari && styles.marginFix)}
-          href={`item/${item.id}`}
+          href={`/item/${item.id}`}
         >
           <div className={styles.overlay}></div>
           <img

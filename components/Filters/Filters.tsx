@@ -6,23 +6,18 @@ import { Categories } from '@types'
 interface FiltersProps {
   categories: Categories[]
   activeCategory?: Categories
-  isPortfolio?: boolean
 }
 
-export const Filters = ({
-  categories,
-  activeCategory,
-  isPortfolio,
-}: FiltersProps) => {
+export const Filters = ({ categories, activeCategory }: FiltersProps) => {
   return (
     <div className={styles.filters}>
       {categories.map((category, i) => (
-        <Link key={i} href={isPortfolio ? `category/${category}` : category}>
+        <Link key={i} href={`/category/${category}`}>
           <a
             className={classnames(
               activeCategory === category ? styles.isActive : styles.isNotActive
             )}
-            href={isPortfolio ? `category/${category}` : category}
+            href={`/category/${category}`}
           >
             {category}
           </a>

@@ -20,7 +20,6 @@ const Portfolio = ({ items }) => {
             Categories.ILLUSTRATION,
             Categories.UIUX,
           ]}
-          isPortfolio
         />
         <Masonry
           breakpointCols={{
