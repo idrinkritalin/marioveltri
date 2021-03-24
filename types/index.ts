@@ -8,7 +8,7 @@ export enum Categories {
 export interface PortfolioItem {
   title: string
   description: {
-    content: [content: [value: string]]
+    content: Array<{ content: { value: string } }>
   }
   coverImage: {
     fields: {
@@ -24,7 +24,13 @@ export interface PortfolioItem {
       }
     }
   }
-  video?: any
+  video?: {
+    fields: {
+      file: {
+        url: string
+      }
+    }
+  }
   client: string
   website: string
   category: Array<Categories>
