@@ -8,9 +8,9 @@ export const useUserAgent = () => {
   useEffect(() => {
     if (typeof window !== 'undefined') {
       const chromeAgent =
-        window.navigator.userAgent.toLowerCase().indexOf('chrome') > -1
+        window.navigator.userAgent.toLowerCase().indexOf('chrome') === -1
       const safariAgent =
-        window.navigator.userAgent.toLowerCase().indexOf('Safari') > -1
+        window.navigator.userAgent.toLowerCase().indexOf('safari') !== -1
       if (chromeAgent && safariAgent) {
         setIsSafari({
           isSafari: true,
