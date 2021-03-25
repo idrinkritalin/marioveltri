@@ -1,0 +1,41 @@
+@import '@styles/variables.scss';
+
+.filters {
+  display: flex;
+  width: 100%;
+  justify-content: space-evenly;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+
+  a {
+    margin-right: 20px;
+    font-size: $h3;
+    font-weight: bold;
+    font-family: 'Work Sans', BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
+      Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+
+    &:hover,
+    &:focus {
+      border-bottom: 5px solid $accent;
+    }
+
+    &:last-child {
+      margin-right: 0;
+    }
+  }
+}
+
+.isActive {
+  border-bottom: 5px solid $accent;
+}
+
+.isNotActive {
+  border-bottom: 5px solid transparent;
+}
+
+@media (min-width: 768px) {
+  .filters {
+    width: 200px;
+    justify-content: space-between;
+  }
+}

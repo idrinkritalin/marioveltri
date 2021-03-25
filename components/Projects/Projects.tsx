@@ -1,15 +1,30 @@
-import classnames from 'classnames'
-import { Container } from '@components/Container/Container'
 import { Divider } from './Divider'
+import Masonry from 'react-masonry-css'
+import { PortfolioItem } from '@components/PortfolioItem/PortfolioItem'
 import styles from './projects.module.scss'
+import { PortfolioItems } from '@types'
 
-export const Projects = () => {
+export const Projects = ({ items }: PortfolioItems) => {
+  const MAX_ITEMS = 6
   return (
     <section id="projects" className={styles.wrapper}>
       <Divider />
-      <Container additionalStyles={classnames(styles.projects)}>
-        <p>masonry</p>
-      </Container>
+      <Masonry
+        breakpointCols={{
+          default: 3,
+          992: 2,
+          768: 1,
+        }}
+        className="masonryGrid"
+        columnClassName="masonryColumn"
+      >
+        {items.map((item, i) => {
+          if (i >= MAX_ITEMS) {
+            return null
+          }
+          return <PortfolioItem item={item} key={i} />
+        })}
+      </Masonry>
     </section>
   )
 }

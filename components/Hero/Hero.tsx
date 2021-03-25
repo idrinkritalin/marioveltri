@@ -7,7 +7,7 @@ import styles from './hero.module.scss'
 
 export const Hero = () => {
   const { scrollY } = useViewportScroll()
-  const y = useTransform(scrollY, [100, 600], [0, 200])
+  const y = useTransform(scrollY, [100, 800], [0, 200])
   return (
     <motion.section id="hero" className={styles.wrapper} style={{ y }}>
       <Image

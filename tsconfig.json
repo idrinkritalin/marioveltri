@@ -17,6 +17,7 @@
     "jsx": "preserve",
     "paths": {
       "@utils/*": ["./utils/*"],
+      "@types": ["./types/index.ts"],
       "@components/*": ["./components/*"],
       "@styles/*": ["./styles/*"]
     }
