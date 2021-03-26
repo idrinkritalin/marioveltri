@@ -1,4 +1,5 @@
 import { fetchPortfolioItems, fetchPortfolioItem } from '@utils/contentful'
+import { useRouter } from 'next/router'
 import Head from 'next/head'
 import { Container } from '@components/Container/Container'
 import { GetStaticPaths, GetStaticProps } from 'next'
@@ -6,23 +7,30 @@ import { PortfolioItem } from '@types'
 
 const ItemPage = ({ fields }: PortfolioItem) => {
   const { title, description, coverImage } = fields
+  const router = useRouter()
   return (
     <>
       <Head>
         <title>{title}</title>
-        <meta name="description" content={description.content[0].content.value} />
         <meta
-          property="og:title"
-          content={title}
+          name="description"
+          content={description.content[0].content.value}
         />
+        <meta property="og:title" content={title} />
         <meta
           property="og:description"
           content={description.content[0].content.value}
         />
+        <meta property="og:image" content={coverImage.fields.file.url} />
+        <meta property="og:url" content={router.pathname} />
+        <meta property="twitter:card" content="summary_large_image" />
+        <meta property="twitter:url" content={router.pathname} />
+        <meta property="twitter:title" content={title} />
         <meta
-          property="og:image"
-          content={coverImage.fields.file.url}
+          property="twitter:description"
+          content={description.content[0].content.value}
         />
+        <meta property="twitter:image" content={coverImage.fields.file.url} />
       </Head>
       <main>
         <Container>
