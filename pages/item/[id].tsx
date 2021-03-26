@@ -6,8 +6,8 @@ import { GetStaticPaths, GetStaticProps } from 'next'
 import { PortfolioItem } from '@types'
 
 const ItemPage = ({ fields }: PortfolioItem) => {
-  const { title, description, coverImage } = fields
   const router = useRouter()
+  const { title, description, coverImage } = fields
   return (
     <>
       <Head>

@@ -13,8 +13,8 @@ const App = ({ Component, pageProps }: AppProps) => {
       <GoogleFonts href="https://fonts.googleapis.com/css2?family=Bitter&display=swap" />
       <Head>
         <title>Mario Veltri - Expert UI Artist</title>
-        <meta name="description" content="xxx" />
-        <meta name="keywords" content="xxx, xxx, xxx" />
+        <meta name="description" content="TODO" />
+        <meta name="keywords" content="TODO" />
         <meta name="robots" content="index, follow" />
         <meta httpEquiv="Content-Type" content="text/html; charset=utf-8" />
         <meta name="language" content="English" />
