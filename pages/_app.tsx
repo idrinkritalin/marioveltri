@@ -12,7 +12,7 @@ const App = ({ Component, pageProps }: AppProps) => {
       <GoogleFonts href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@800&display=swap" />
       <GoogleFonts href="https://fonts.googleapis.com/css2?family=Bitter&display=swap" />
       <Head>
-        <title>Mario Veltri</title>
+        <title>Mario Veltri - Senior Designer</title>
       </Head>
       <Header />
       <Component {...pageProps} />

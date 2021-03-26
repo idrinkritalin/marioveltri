@@ -5,10 +5,15 @@ import { Filters } from '@components/Filters/Filters'
 import Masonry from 'react-masonry-css'
 import { PortfolioItem } from '@components/PortfolioItem/PortfolioItem'
 import styles from '@styles/portfolio.module.scss'
-import { GetStaticProps } from 'next'
+import { GetStaticPaths, GetStaticProps } from 'next'
 import { Categories, PortfolioItem as PortfolioItemType } from '@types'
 
-const Animation = ({ items }) => {
+interface CategoryPageProps {
+  items: PortfolioItemType[],
+  category: Categories
+}
+
+const CategoryPage = ({ items, category }: CategoryPageProps) => {
   const shuffledItems = shuffleArray(items)
   return (
     <main className={styles.portfolio}>
@@ -20,7 +25,7 @@ const Animation = ({ items }) => {
             Categories.ILLUSTRATION,
             Categories.UIUX,
           ]}
-          activeCategory={Categories.ANIMATION}
+          activeCategory={category}
         />
         <Masonry
           breakpointCols={{
@@ -40,8 +45,9 @@ const Animation = ({ items }) => {
   )
 }
 
-export const getStaticProps: GetStaticProps = async () => {
-  const res = await fetchPortfolioCategory(Categories.ANIMATION)
+export const getStaticProps: GetStaticProps = async (content) => {
+  const { category } = content.params
+  const res = await fetchPortfolioCategory(category as Categories)
   const items = await res.map((item) => {
     return {
       id: item.sys.id,
@@ -52,8 +58,21 @@ export const getStaticProps: GetStaticProps = async () => {
   return {
     props: {
       items,
+      category
     },
   }
 }
 
-export default Animation
+export const getStaticPaths: GetStaticPaths = async () => {
+  return {
+    paths: [
+      { params: { category: 'uiux' } },
+      { params: { category: 'animation' } },
+      { params: { category: 'graphic' } },
+      { params: { category: 'illustration' } },
+    ],
+    fallback: false,
+  }
+}
+
+export default CategoryPage
