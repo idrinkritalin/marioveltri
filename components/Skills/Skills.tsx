@@ -24,8 +24,9 @@ export const Skills = () => {
             directing teams of designers.
           </p>
           <a
-            href="/mario_veltri_resume.pdf"
+            href="https://drive.google.com/file/d/1I_F3QIMm0fz0T7quUvU9WpMOthgmjDh1/view?usp=sharing"
             target="_blank"
+            rel="noreferrer"
             className={classnames('linkAsBtn', 'button')}
           >
             DOWNLOAD CV
