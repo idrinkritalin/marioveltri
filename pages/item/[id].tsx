@@ -12,6 +12,14 @@ const ItemPage = ({ fields }: PortfolioItem) => {
         <title>{title}</title>
         <meta name="description" content={description.content[0].content.value} />
         <meta
+          property="og:title"
+          content={title}
+        />
+        <meta
+          property="og:description"
+          content={description.content[0].content.value}
+        />
+        <meta
           property="og:image"
           content={coverImage.fields.file.url}
         />
