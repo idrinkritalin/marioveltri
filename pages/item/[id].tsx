@@ -1,17 +1,28 @@
 import { fetchPortfolioItems, fetchPortfolioItem } from '@utils/contentful'
+import Head from 'next/head'
 import { Container } from '@components/Container/Container'
 import { GetStaticPaths, GetStaticProps } from 'next'
 import { PortfolioItem } from '@types'
 
 const ItemPage = ({ fields }: PortfolioItem) => {
-  const { title, description } = fields
+  const { title, description, coverImage } = fields
   return (
-    <main>
-      <Container>
-        <h1>{title}</h1>
-        <p>{description.content[0].content[0].value}</p>
-      </Container>
-    </main>
+    <>
+      <Head>
+        <title>{title}</title>
+        <meta name="description" content={description.content[0].content.value} />
+        <meta
+          property="og:image"
+          content={coverImage.fields.file.url}
+        />
+      </Head>
+      <main>
+        <Container>
+          <h1>{title}</h1>
+          <p>{description.content[0].content[0].value}</p>
+        </Container>
+      </main>
+    </>
   )
 }
 

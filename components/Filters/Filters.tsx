@@ -13,12 +13,14 @@ export const Filters = ({ categories, activeCategory }: FiltersProps) => {
   const router = useRouter()
   return (
     <div className={styles.filters}>
-      <Link href='/portfolio'>
+      <Link href="/portfolio">
         <a
           className={classnames(
-            router.pathname === '/portfolio' ? styles.isActive : styles.isNotActive
+            router.pathname === '/portfolio'
+              ? styles.isActive
+              : styles.isNotActive
           )}
-          href='/portfolio'
+          href="/portfolio"
         >
           all
         </a>

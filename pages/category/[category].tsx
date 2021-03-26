@@ -9,7 +9,7 @@ import { GetStaticPaths, GetStaticProps } from 'next'
 import { Categories, PortfolioItem as PortfolioItemType } from '@types'
 
 interface CategoryPageProps {
-  items: PortfolioItemType[],
+  items: PortfolioItemType[]
   category: Categories
 }
 
@@ -58,7 +58,7 @@ export const getStaticProps: GetStaticProps = async (content) => {
   return {
     props: {
       items,
-      category
+      category,
     },
   }
 }
