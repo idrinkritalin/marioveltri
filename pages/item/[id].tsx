@@ -37,9 +37,11 @@ const ItemPage = ({ fields }: PortfolioItem) => {
         <Container>
           <h1>{title}</h1>
           <p>{description.content[0].content[0].value}</p>
-          <video width="400" autoPlay muted loop>
-            <source src={video.fields.file.url} type="video/mp4"/>
-          </video>
+          {video && (
+            <video width="400" autoPlay muted loop>
+              <source src={video.fields.file.url} type="video/mp4" />
+            </video>
+          )}
         </Container>
       </main>
     </>
