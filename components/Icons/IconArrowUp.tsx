@@ -13,17 +13,15 @@ export const IconArrowUp = ({
   return (
     <IconWrapper
       className={additionalStyles ?? classnames(additionalStyles)}
-      width="50"
-      height="50"
-      viewBox="0 0 50 50"
+      width="40"
+      height="40"
+      viewBox="0 0 40 40"
       fill={fill}
       title="Icon/ArrowUp"
     >
       <path
-        fill="#FFF"
-        fillRule="nonzero"
-        d="M37.826 19L27.072 29.773 16.319 19 13 22.325 27.072 36.423 41.144 22.325z"
-        transform="rotate(-180 27.072 27.711)"
+        d="M27.655 14.4L19.834 22.235 12.014 14.4 9.6 16.818 19.834 27.071 30.069 16.818z"
+        transform="translate(-1355 -4386) translate(1346 4372) rotate(-180 19.834 20.736)"
       />
     </IconWrapper>
   )

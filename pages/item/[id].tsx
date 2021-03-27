@@ -99,22 +99,22 @@ const ItemPage = ({ fields }: PortfolioItem) => {
               ))}
               <h3>Social share:</h3>
               <EmailShareButton url={location}>
-                <EmailIcon size={32} round={true} />
+                <EmailIcon className={styles.icon} size={32} round={true} />
               </EmailShareButton>
               <FacebookShareButton url={location}>
-                <FacebookIcon size={32} round={true} />
+                <FacebookIcon className={styles.icon} size={32} round={true} />
               </FacebookShareButton>
               <LinkedinShareButton url={location}>
-                <LinkedinIcon size={32} round={true} />
+                <LinkedinIcon className={styles.icon} size={32} round={true} />
               </LinkedinShareButton>
               <PinterestShareButton
                 media={coverImage.fields.file.url}
                 url={location}
               >
-                <PinterestIcon size={32} round={true} />
+                <PinterestIcon className={styles.icon} size={32} round={true} />
               </PinterestShareButton>
               <TwitterShareButton url={location}>
-                <TwitterIcon size={32} round={true} />
+                <TwitterIcon className={styles.icon} size={32} round={true} />
               </TwitterShareButton>
               <WhatsappShareButton url={location}>
                 <WhatsappIcon size={32} round={true} />
