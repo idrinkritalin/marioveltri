@@ -12,7 +12,7 @@ const Portfolio = ({ items }) => {
   const shuffledItems = shuffleArray(items)
   return (
     <main className={styles.portfolio}>
-      <Container>
+      <Container additionalStyles={styles.wrapper}>
         <Filters
           categories={[
             Categories.ANIMATION,
@@ -21,20 +21,20 @@ const Portfolio = ({ items }) => {
             Categories.UIUX,
           ]}
         />
-        <Masonry
-          breakpointCols={{
-            default: 3,
-            992: 2,
-            768: 1,
-          }}
-          className="masonryGrid"
-          columnClassName="masonryColumn"
-        >
-          {shuffledItems.map((item, i) => {
-            return <PortfolioItem item={item as PortfolioItemType} key={i} />
-          })}
-        </Masonry>
       </Container>
+      <Masonry
+        breakpointCols={{
+          default: 3,
+          992: 2,
+          768: 1,
+        }}
+        className="masonryGrid"
+        columnClassName="masonryColumn"
+      >
+        {shuffledItems.map((item, i) => {
+          return <PortfolioItem item={item as PortfolioItemType} key={i} />
+        })}
+      </Masonry>
     </main>
   )
 }

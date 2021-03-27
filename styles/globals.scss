@@ -59,6 +59,16 @@ p {
   line-height: 1.7;
 }
 
+@media (max-width: 768px) {
+  h1 {
+    font-size: $h1-mob;
+  }
+  
+  h2 {
+    font-size: $h2-mob;
+  }
+}
+
 .linkAsBtn {
   padding: 10px 30px;
   border: none;

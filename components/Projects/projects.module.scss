@@ -24,3 +24,11 @@
   flex-wrap: wrap;
   justify-content: space-between;
 }
+
+@media (max-width: 768px) {
+  .divider {
+    .title {
+      font-size: $h1-mob;
+    }
+  }
+}

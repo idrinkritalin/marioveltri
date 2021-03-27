@@ -3,20 +3,22 @@
 .filters {
   display: flex;
   width: 100%;
-  justify-content: space-evenly;
+  justify-content: center;
   margin-bottom: 20px;
   text-transform: uppercase;
 
   a {
-    margin-right: 20px;
-    font-size: $h3;
+    margin-right: 15px;
+    padding-bottom: 5px;
+    font-size: $p;
     font-weight: bold;
     font-family: 'Work Sans', BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
       Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+    z-index: 99999;
 
     &:hover,
     &:focus {
-      border-bottom: 5px solid $accent;
+      border-bottom: 3px solid $accent;
     }
 
     &:last-child {
@@ -25,17 +27,39 @@
   }
 }
 
+a.isActive {
+  color: $accent
+}
+
+.line {
+  height: 3px;
+  width: 100%;
+  position: absolute;
+  top: 65px;
+  background-color: $sub;
+}
+
 .isActive {
-  border-bottom: 5px solid $accent;
+  border-bottom: 3px solid $accent;
+  z-index: 99999;
 }
 
 .isNotActive {
-  border-bottom: 5px solid transparent;
+  border-bottom: 3px solid transparent;
 }
 
 @media (min-width: 768px) {
   .filters {
     width: 200px;
     justify-content: space-between;
+
+    a {
+      font-size: $h3;
+      margin-right: 20px;
+    }
+  }
+
+  .line {
+    width: 40%;
   }
 }

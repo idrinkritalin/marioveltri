@@ -22,7 +22,7 @@ const CategoryPage = ({ items, category }: CategoryPageProps) => {
   return (
     <>
       <Head>
-        <title>Portfolio / {category}</title>
+        <title>Portfolio / {category.toUpperCase()}</title>
         <meta property="og:title" content={fields.title} />
         <meta
           property="og:description"
@@ -43,7 +43,7 @@ const CategoryPage = ({ items, category }: CategoryPageProps) => {
         />
       </Head>
       <main className={styles.portfolio}>
-        <Container>
+        <Container additionalStyles={styles.wrapper}>
           <Filters
             categories={[
               Categories.ANIMATION,
@@ -53,20 +53,20 @@ const CategoryPage = ({ items, category }: CategoryPageProps) => {
             ]}
             activeCategory={category}
           />
-          <Masonry
-            breakpointCols={{
-              default: 3,
-              992: 2,
-              768: 1,
-            }}
-            className="masonryGrid"
-            columnClassName="masonryColumn"
-          >
-            {shuffledItems.map((item, i) => {
-              return <PortfolioItem item={item as PortfolioItemType} key={i} />
-            })}
-          </Masonry>
         </Container>
+        <Masonry
+          breakpointCols={{
+            default: 3,
+            992: 2,
+            768: 1,
+          }}
+          className="masonryGrid"
+          columnClassName="masonryColumn"
+        >
+          {shuffledItems.map((item, i) => {
+            return <PortfolioItem item={item as PortfolioItemType} key={i} />
+          })}
+        </Masonry>
       </main>
     </>
   )
