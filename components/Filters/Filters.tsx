@@ -37,6 +37,7 @@ export const Filters = ({ categories, activeCategory }: FiltersProps) => {
           </a>
         </Link>
       ))}
+      <div className={styles.line}></div>
     </div>
   )
 }

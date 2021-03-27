@@ -43,3 +43,9 @@
     flex-basis: 40%;
   }
 }
+
+@media (max-width: 768px) {
+  .title {
+    font-size: $h1-mob;
+  }
+}

@@ -6,8 +6,14 @@
   right: 20px;
   background: $accent;
   border-radius: 50%;
-  width: 55px;
-  height: 55px;
+  width: 40px;
+  height: 40px;
+  z-index: 99999;
+
+  svg {
+    margin-top: 11px;
+    margin-left: 9px;
+  }
 }
 
 .icon {
