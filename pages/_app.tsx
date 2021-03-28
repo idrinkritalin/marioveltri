@@ -4,14 +4,12 @@ import { Header } from '@components/Header/Header'
 import { Footer } from '@components/Footer/Footer'
 import { ScrollTop } from '@components/ScrollTop/ScrollTop'
 import { GoogleFonts } from 'next-google-fonts'
-import ReactGA from 'react-ga'
 import '@styles/globals.scss'
 
 const App = ({ Component, pageProps }: AppProps) => {
-  ReactGA.initialize('G-PHN3FWDBT')
   return (
     <>
-      <GoogleFonts href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@800&display=swap" />
+      <GoogleFonts href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@800;300&display=swap" />
       <GoogleFonts href="https://fonts.googleapis.com/css2?family=Bitter&display=swap" />
       <Head>
         <title>Mario Veltri - Expert UI Artist</title>

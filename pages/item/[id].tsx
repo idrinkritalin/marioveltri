@@ -32,7 +32,6 @@ const ItemPage = ({ fields }: PortfolioItem) => {
     image,
     video,
     client,
-    category,
     website,
   } = fields
   return (
@@ -60,66 +59,59 @@ const ItemPage = ({ fields }: PortfolioItem) => {
         <meta property="twitter:image" content={coverImage.fields.file.url} />
       </Head>
       <main>
-        <Container>
-          <h1>{title}</h1>
-          <p>{description.content[0].content[0].value}</p>
-          <div className={styles.content}>
-            <div className={styles.media}>
-              {video ? (
-                <video autoPlay muted loop>
-                  <source src={video.fields.file.url} type="video/mp4" />
-                </video>
-              ) : (
-                <div
-                  style={{ backgroundImage: `url(${image.fields.file.url})` }}
-                  className={styles.image}
-                ></div>
-              )}
-            </div>
-            <div className={styles.text}>
-              {client && (
-                <>
-                  <h3>Client:</h3>
-                  <p>{client}</p>
-                </>
-              )}
-              {website && (
-                <>
-                  <h3>Website:</h3>
-                  <a rel="noreferrer" target="_blank" href={website}>
-                    <p>{website}</p>
-                  </a>
-                </>
-              )}
-              <h3>Category:</h3>
-              {category.map((category, i) => (
-                <p className={styles.category} key={i}>
-                  {category}
-                </p>
-              ))}
-              <h3>Social share:</h3>
-              <EmailShareButton url={location}>
-                <EmailIcon className={styles.icon} size={32} round={true} />
-              </EmailShareButton>
-              <FacebookShareButton url={location}>
-                <FacebookIcon className={styles.icon} size={32} round={true} />
-              </FacebookShareButton>
-              <LinkedinShareButton url={location}>
-                <LinkedinIcon className={styles.icon} size={32} round={true} />
-              </LinkedinShareButton>
-              <PinterestShareButton
-                media={coverImage.fields.file.url}
-                url={location}
-              >
-                <PinterestIcon className={styles.icon} size={32} round={true} />
-              </PinterestShareButton>
-              <TwitterShareButton url={location}>
-                <TwitterIcon className={styles.icon} size={32} round={true} />
-              </TwitterShareButton>
-              <WhatsappShareButton url={location}>
-                <WhatsappIcon size={32} round={true} />
-              </WhatsappShareButton>
-            </div>
+        <Container additionalStyles={styles.item}>
+          <div className={styles.title}>
+            <h1>{title}</h1>
+            <p>{description.content[0].content[0].value}</p>
+          </div>
+          {video ? (
+            <video width="100%" autoPlay loop controls>
+              <source src={video.fields.file.url} type="video/mp4" />
+            </video>
+          ) : (
+            <img
+              className={styles.image}
+              alt={title}
+              src={image.fields.file.url}
+            />
+          )}
+          <div className={styles.text}>
+            {client && (
+              <>
+                <h3>Client:</h3>
+                <p>{client}</p>
+              </>
+            )}
+            {website && (
+              <>
+                <h3>Website:</h3>
+                <a rel="noreferrer" target="_blank" href={website}>
+                  <p>{website}</p>
+                </a>
+              </>
+            )}
+            <h3 className={styles.share}>Share me on:</h3>
+            <EmailShareButton url={location}>
+              <EmailIcon className={styles.icon} size={32} round={true} />
+            </EmailShareButton>
+            <FacebookShareButton url={location}>
+              <FacebookIcon className={styles.icon} size={32} round={true} />
+            </FacebookShareButton>
+            <LinkedinShareButton url={location}>
+              <LinkedinIcon className={styles.icon} size={32} round={true} />
+            </LinkedinShareButton>
+            <PinterestShareButton
+              media={coverImage.fields.file.url}
+              url={location}
+            >
+              <PinterestIcon className={styles.icon} size={32} round={true} />
+            </PinterestShareButton>
+            <TwitterShareButton url={location}>
+              <TwitterIcon className={styles.icon} size={32} round={true} />
+            </TwitterShareButton>
+            <WhatsappShareButton url={location}>
+              <WhatsappIcon size={32} round={true} />
+            </WhatsappShareButton>
           </div>
         </Container>
       </main>

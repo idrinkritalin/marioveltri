@@ -17,7 +17,6 @@ export const Footer = () => {
         </div>
         <div className={styles.contacts}>
           <h3>CONTACT ME</h3>
-          <p>Skype ID: Nekaris</p>
           <a href="mailto:info@marioveltri.com?subject=marioveltri.com">
             info@marioveltri.com
           </a>
@@ -42,8 +41,8 @@ export const Footer = () => {
             <span aria-label="heart emoji" role="img">
               ❤️
             </span>{' '}
-            from <a href="www.idrinrkitalin.it">idrinkritalin.it</a> - Copyright
-            © 2021 All rights reserved
+            from <a href="http://www.idrinrkitalin.it">idrinkritalin.it</a> -
+            Copyright © 2021 All rights reserved
           </p>
         </div>
       </Container>

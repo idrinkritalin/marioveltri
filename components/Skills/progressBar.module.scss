@@ -7,10 +7,14 @@
   margin: 20px 0;
 }
 
+.container:last-child {
+  margin-bottom: 0;
+}
+
 .title {
   flex-basis: 50%;
   margin: 0;
-  font-weight: bold;
+  font-weight: 800;
   font-size: $p;
 }
 

@@ -11,7 +11,7 @@
     margin-right: 15px;
     padding-bottom: 5px;
     font-size: $p;
-    font-weight: bold;
+    font-weight: 200;
     font-family: 'Work Sans', BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
       Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
     z-index: 99999;
@@ -29,6 +29,7 @@
 
 a.isActive {
   color: $accent;
+  font-weight: 800;
 }
 
 .line {
