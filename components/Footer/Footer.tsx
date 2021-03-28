@@ -41,7 +41,7 @@ export const Footer = () => {
             <span aria-label="heart emoji" role="img">
               ❤️
             </span>{' '}
-            from <a href="http://www.idrinrkitalin.it">idrinkritalin.it</a> -
+            from <a href="http://www.idrinkritalin.it">idrinkritalin.it</a> -
             Copyright © 2021 All rights reserved
           </p>
         </div>
