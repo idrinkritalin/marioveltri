@@ -9,6 +9,10 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+
+  img {
+    max-height: 50px;
+  }
 }
 
 .card {
