@@ -32,14 +32,6 @@ a.isActive {
   font-weight: 800;
 }
 
-.line {
-  height: 3px;
-  width: 100%;
-  position: absolute;
-  top: 65px;
-  background-color: $sub;
-}
-
 .isActive {
   border-bottom: 3px solid $accent;
   z-index: 99999;
@@ -58,9 +50,5 @@ a.isActive {
       font-size: $h3;
       margin-right: 20px;
     }
-  }
-
-  .line {
-    width: 40%;
   }
 }
