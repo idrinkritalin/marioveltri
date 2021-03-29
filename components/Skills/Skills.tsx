@@ -9,6 +9,7 @@ export const Skills = () => {
     { title: 'PHOTOSHOP', completed: 92 },
     { title: 'ILLUSTRATOR', completed: 92 },
     { title: 'INDESIGN', completed: 80 },
+    { title: 'UNITY', completed: 50 },
     { title: 'MAYA GENERALIST', completed: 80 },
   ]
   return (
