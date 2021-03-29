@@ -5,7 +5,6 @@ import styles from './projects.module.scss'
 import { PortfolioItems } from '@types'
 
 export const Projects = ({ items }: PortfolioItems) => {
-  const MAX_ITEMS = 6
   return (
     <section id="projects" className={styles.wrapper}>
       <Divider />
@@ -19,9 +18,6 @@ export const Projects = ({ items }: PortfolioItems) => {
         columnClassName="masonryColumn"
       >
         {items.map((item, i) => {
-          if (i >= MAX_ITEMS) {
-            return null
-          }
           return <PortfolioItem item={item} key={i} />
         })}
       </Masonry>
