@@ -1,5 +1,4 @@
 import { fetchPortfolioItems } from '@utils/contentful'
-import { shuffleArray } from '@utils/shuffleArray'
 import { Container } from '@components/Container/Container'
 import { Filters } from '@components/Filters/Filters'
 import Masonry from 'react-masonry-css'
@@ -9,7 +8,6 @@ import { GetStaticProps } from 'next'
 import { Categories, PortfolioItem as PortfolioItemType } from '@types'
 
 const Portfolio = ({ items }) => {
-  const shuffledItems = shuffleArray(items)
   return (
     <main className={styles.portfolio}>
       <Container additionalStyles={styles.wrapper}>
@@ -31,7 +29,7 @@ const Portfolio = ({ items }) => {
         className="masonryGrid"
         columnClassName="masonryColumn"
       >
-        {shuffledItems.map((item, i) => {
+        {items.map((item, i) => {
           return <PortfolioItem item={item as PortfolioItemType} key={i} />
         })}
       </Masonry>

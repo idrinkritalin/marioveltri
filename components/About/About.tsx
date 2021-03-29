@@ -1,3 +1,4 @@
+/* eslint-disable react/no-unescaped-entities */
 import Image from 'next/image'
 import classnames from 'classnames'
 import AnchorLink from 'react-anchor-link-smooth-scroll'
@@ -12,14 +13,37 @@ export const About = () => {
           <h3 className={styles.pre}>ABOUT ME</h3>
           <h2 className={styles.title}>Who I am and what I do</h2>
           <p>
+            Whenever a recruiter asks me if I’m a generalist or a specialist, I
+            say "YES".
+          </p>
+          <p>
+            Yes, I have a skillset that may qualify me as a generalist Yes, I’m
+            specialised in UI. A good UI artist needs to master a synergy of
+            skills.
+          </p>
+          <p>
             My professional path has lead me thought many fields from publishing
-            to illustration, 3D, interface design, CG and VFX. I am very open
-            minded, versatile and hardworking. What I love the most is
-            developing my skills, being productive and work in synergy with the
-            team members. By using different knowledges from my areas of
-            expertise, I love to find solutions outside the schemes and to
-            overcome technical limitations. I think the perfect artist must not
-            have any wall between his brain/soul and his final result.
+            to illustration, 3D, graphic design, CG and VFX.
+          </p>
+          <p>
+            I managed to learn from several fields, cause I’m very open minded
+            and I always looked for people better than me at something and I
+            always looked for schools where I could learn from everyone.
+          </p>
+          <p>
+            I love being productive and work in synergy with the team members. I
+            love to find solutions outside the schemes and to overcome technical
+            limitations by using different knowledges from my areas of
+            expertise.
+          </p>
+          <p>
+            I think the perfect Artist must not have any wall between his ideas
+            and his final result of his works, that’s something that can be
+            acquired with years of proactive and discipline.
+          </p>
+          <p>
+            My motto is: “love what I do, do what I love and I never stopped
+            dreaming”.
           </p>
           <AnchorLink
             href="#contacts"

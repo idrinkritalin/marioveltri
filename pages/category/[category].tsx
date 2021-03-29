@@ -1,5 +1,4 @@
 import { fetchPortfolioCategory } from '@utils/contentful'
-import { shuffleArray } from '@utils/shuffleArray'
 import { useRouter } from 'next/router'
 import Head from 'next/head'
 import { Container } from '@components/Container/Container'
@@ -18,7 +17,6 @@ interface CategoryPageProps {
 const CategoryPage = ({ items, category }: CategoryPageProps) => {
   const router = useRouter()
   const { fields } = items[0]
-  const shuffledItems = shuffleArray(items)
   return (
     <>
       <Head>
@@ -63,7 +61,7 @@ const CategoryPage = ({ items, category }: CategoryPageProps) => {
           className="masonryGrid"
           columnClassName="masonryColumn"
         >
-          {shuffledItems.map((item, i) => {
+          {items.map((item, i) => {
             return <PortfolioItem item={item as PortfolioItemType} key={i} />
           })}
         </Masonry>

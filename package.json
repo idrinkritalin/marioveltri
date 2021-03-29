@@ -15,7 +15,9 @@
     "commit:pre": "npm run lint && npm run format && npm run ts"
   },
   "dependencies": {
+    "@analytics/google-analytics": "^0.5.2",
     "@contentful/rich-text-html-renderer": "^14.1.2",
+    "analytics": "^0.7.5",
     "classnames": "^2.2.6",
     "contentful": "^8.2.0",
     "framer-motion": "^4.0.0",
