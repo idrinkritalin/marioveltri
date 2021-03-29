@@ -1,3 +1,6 @@
+import { BLOCKS, INLINES } from '@contentful/rich-text-types'
+import { documentToHtmlString } from '@contentful/rich-text-html-renderer'
+
 const space = process.env.CONTENTFUL_SPACE_ID
 const accessToken = process.env.CONTENTFUL_API_KEY
 
@@ -50,3 +53,13 @@ export const fetchPortfolioCategory = async (category: string) => {
     return null
   }
 }
+
+const options = {
+  renderNode: {
+    [BLOCKS.PARAGRAPH]: (node, next) => `${next(node.content)}`,
+    [INLINES.HYPERLINK]: (node, next) => `${next(node.content)}`,
+  },
+}
+
+export const formatDescription = (description) =>
+  documentToHtmlString(description, options)

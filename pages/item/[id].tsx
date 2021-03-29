@@ -1,5 +1,9 @@
 /* eslint-disable jsx-a11y/media-has-caption */
-import { fetchPortfolioItems, fetchPortfolioItem } from '@utils/contentful'
+import {
+  fetchPortfolioItems,
+  fetchPortfolioItem,
+  formatDescription,
+} from '@utils/contentful'
 import { useRouter } from 'next/router'
 import { useWindowLocation } from '@utils/useWindowLocation'
 import Head from 'next/head'
@@ -34,35 +38,27 @@ const ItemPage = ({ fields }: PortfolioItem) => {
     client,
     website,
   } = fields
+  const formattedDescription = formatDescription(description)
   return (
     <>
       <Head>
         <title>{title}</title>
-        <meta
-          name="description"
-          content={description.content[0].content.value}
-        />
+        <meta name="description" content={formattedDescription} />
         <meta property="og:title" content={title} />
-        <meta
-          property="og:description"
-          content={description.content[0].content.value}
-        />
+        <meta property="og:description" content={formattedDescription} />
         <meta property="og:image" content={coverImage.fields.file.url} />
         <meta property="og:url" content={router.pathname} />
         <meta property="twitter:card" content="summary_large_image" />
         <meta property="twitter:url" content={router.pathname} />
         <meta property="twitter:title" content={title} />
-        <meta
-          property="twitter:description"
-          content={description.content[0].content.value}
-        />
+        <meta property="twitter:description" content={formattedDescription} />
         <meta property="twitter:image" content={coverImage.fields.file.url} />
       </Head>
       <main>
         <Container additionalStyles={styles.item}>
           <div className={styles.title}>
             <h1>{title}</h1>
-            <p>{description.content[0].content[0].value}</p>
+            <p>{formattedDescription}</p>
           </div>
           {video ? (
             <video width="100%" autoPlay loop controls>
