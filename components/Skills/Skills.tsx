@@ -9,8 +9,9 @@ export const Skills = () => {
     { title: 'PHOTOSHOP', completed: 92 },
     { title: 'ILLUSTRATOR', completed: 92 },
     { title: 'INDESIGN', completed: 80 },
+    { title: 'AFTER EFFECTS', completed: 80 },
     { title: 'UNITY', completed: 50 },
-    { title: 'MAYA GENERALIST', completed: 80 },
+    { title: 'MAYA', completed: 75 },
   ]
   return (
     <section id="skills" className={styles.wrapper}>
