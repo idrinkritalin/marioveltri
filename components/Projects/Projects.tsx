@@ -1,3 +1,4 @@
+import { shuffleArray } from '@utils/shuffleArray'
 import { Divider } from './Divider'
 import Masonry from 'react-masonry-css'
 import { PortfolioItem } from '@components/PortfolioItem/PortfolioItem'
@@ -6,6 +7,7 @@ import { PortfolioItems, PortfolioItem as PortfolioItemType } from '@types'
 
 export const Projects = ({ items }: PortfolioItems) => {
   const MAX_ITEMS = 6
+  const shuffledItems = shuffleArray(items)
   return (
     <section id="projects" className={styles.wrapper}>
       <Divider />
@@ -18,7 +20,7 @@ export const Projects = ({ items }: PortfolioItems) => {
         className="masonryGrid"
         columnClassName="masonryColumn"
       >
-        {items.map((item, i) => {
+        {shuffledItems.map((item, i) => {
           if (i >= MAX_ITEMS) {
             return null
           }
