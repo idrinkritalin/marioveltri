@@ -12,6 +12,7 @@ export const Contacts = () => {
           whileHover={{ scale: 1.1 }}
           href="https://www.google.com/maps/place/Munich/data=!4m2!3m1!1s0x479e75f9a38c5fd9:0x10cb84a7db1987d?sa=X&ved=2ahUKEwitlZSunsbvAhUMtxQKHeBkCiUQ8gEwAHoECAQQAQ"
           target="_blank"
+          rel="noreferrer"
         >
           <img src="/iconBeer.svg" alt="Icon beer" />
           <h3 className={styles.text}>Where I am</h3>
@@ -31,6 +32,7 @@ export const Contacts = () => {
           whileHover={{ scale: 1.1 }}
           href="http://www.linkedin.com/in/marioveltri"
           target="_blank"
+          rel="noreferrer"
         >
           <img src="/iconLinkedin.svg" alt="Icon linkedin" />
           <h3 className={styles.text}>LinkedIn</h3>
