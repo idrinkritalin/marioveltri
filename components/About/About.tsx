@@ -42,8 +42,7 @@ export const About = () => {
             acquired with years of studies and discipline.
           </p>
           <p>
-            My motto is: “love what you do, do what you love and never stopped
-            dreaming”.
+            My motto is: “love what you do, do what you love and never stop dreaming”.
           </p>
           <AnchorLink
             href="#contacts"
