@@ -13,13 +13,13 @@ export const About = () => {
           <h3 className={styles.pre}>ABOUT ME</h3>
           <h2 className={styles.title}>Who I am and what I do</h2>
           <p>
-            Whenever a recruiter asks me if I’m a generalist or a specialist, I
-            say "YES".
+            Whenever a recruiter asks me if I’m a generalist or a specialist I
+            aswer: "YES".
           </p>
+          <p>Yes, I have a skillset that may qualify me as a generalist.</p>
           <p>
-            Yes, I have a skillset that may qualify me as a generalist Yes, I’m
-            specialised in UI. A good UI artist needs to master a synergy of
-            skills.
+            Yes, I’m specialised in UI. A good UI artist needs to master a
+            synergy of skills.
           </p>
           <p>
             My professional path has lead me thought many fields from publishing
@@ -39,10 +39,10 @@ export const About = () => {
           <p>
             I think the perfect Artist must not have any wall between his ideas
             and his final result of his works, that’s something that can be
-            acquired with years of proactive and discipline.
+            acquired with years of studies and discipline.
           </p>
           <p>
-            My motto is: “love what I do, do what I love and I never stopped
+            My motto is: “love what you do, do what you love and never stopped
             dreaming”.
           </p>
           <AnchorLink

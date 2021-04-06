@@ -8,7 +8,7 @@ export const Footer = () => {
     <footer className={styles.footer}>
       <Container additionalStyles={styles.wrapper}>
         <div className={styles.text}>
-          <h3>WHO YOU GONNA CALL?</h3>
+          <h3>WHO YA GONNA CALL?</h3>
           <p>
             Feel free to get in touch if you need an esteem, design
             consultancies, workforce for your projects or if you want to hangout
