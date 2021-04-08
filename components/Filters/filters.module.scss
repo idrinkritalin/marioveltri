@@ -6,6 +6,7 @@
   justify-content: center;
   margin-bottom: 20px;
   text-transform: uppercase;
+  flex-wrap: wrap;
 
   a {
     margin-right: 15px;
@@ -19,10 +20,6 @@
     &:hover,
     &:focus {
       border-bottom: 3px solid $accent;
-    }
-
-    &:last-child {
-      margin-right: 0;
     }
   }
 }
@@ -45,10 +42,15 @@ a.isActive {
   .filters {
     width: 200px;
     justify-content: space-between;
+    flex-wrap: nowrap;
 
     a {
       font-size: $h3;
       margin-right: 20px;
+
+      &:last-child {
+        margin-right: 0;
+      }
     }
   }
 }
