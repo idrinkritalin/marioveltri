@@ -16,7 +16,7 @@ export const Header = () => {
   const [isMenuOpen, setMenuOpen] = useState(false)
   const isHomePage: boolean = router.pathname === '/'
   const navVariants = {
-    hidden: { display: 'none', height: 0, opacity: 0 },
+    hidden: { display: 'none', opacity: 0 },
     visible: { height: 'auto', opacity: 1 },
   }
 

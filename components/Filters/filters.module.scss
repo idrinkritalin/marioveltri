@@ -10,7 +10,8 @@
 
   a {
     margin-right: 15px;
-    padding-bottom: 5px;
+    margin-bottom: 5px;
+    padding-bottom: 1px;
     font-size: $p;
     font-weight: 200;
     font-family: 'Work Sans', BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
@@ -47,6 +48,7 @@ a.isActive {
     a {
       font-size: $h3;
       margin-right: 20px;
+      margin-bottom: 0;
 
       &:last-child {
         margin-right: 0;
