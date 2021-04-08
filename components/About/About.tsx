@@ -14,7 +14,7 @@ export const About = () => {
           <h2 className={styles.title}>Who I am and what I do</h2>
           <p>
             Whenever a recruiter asks me if I’m a generalist or a specialist I
-            aswer: "YES".
+            answer: "YES".
           </p>
           <p>Yes, I have a skillset that may qualify me as a generalist.</p>
           <p>
@@ -26,9 +26,9 @@ export const About = () => {
             to illustration, 3D, graphic design, CG and VFX.
           </p>
           <p>
-            I managed to learn from several fields, cause I’m very open minded
-            and I always looked for people better than me at something and I
-            always looked for schools where I could learn from everyone.
+            I managed to learn from several disciplines, cause I’m very open
+            minded and I always looked for people better than me at something
+            and I always looked for schools where I could learn from everyone.
           </p>
           <p>
             I love being productive and work in synergy with the team members. I
@@ -42,7 +42,8 @@ export const About = () => {
             acquired with years of studies and discipline.
           </p>
           <p>
-            My motto is: “love what you do, do what you love and never stop dreaming”.
+            My motto is: “love what you do, do what you love and never stop
+            dreaming”.
           </p>
           <AnchorLink
             href="#contacts"

@@ -6,10 +6,12 @@
   justify-content: center;
   margin-bottom: 20px;
   text-transform: uppercase;
+  flex-wrap: wrap;
 
   a {
     margin-right: 15px;
-    padding-bottom: 5px;
+    margin-bottom: 5px;
+    padding-bottom: 1px;
     font-size: $p;
     font-weight: 200;
     font-family: 'Work Sans', BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
@@ -19,10 +21,6 @@
     &:hover,
     &:focus {
       border-bottom: 3px solid $accent;
-    }
-
-    &:last-child {
-      margin-right: 0;
     }
   }
 }
@@ -45,10 +43,16 @@ a.isActive {
   .filters {
     width: 200px;
     justify-content: space-between;
+    flex-wrap: nowrap;
 
     a {
       font-size: $h3;
       margin-right: 20px;
+      margin-bottom: 0;
+
+      &:last-child {
+        margin-right: 0;
+      }
     }
   }
 }

@@ -16,8 +16,8 @@ export const Header = () => {
   const [isMenuOpen, setMenuOpen] = useState(false)
   const isHomePage: boolean = router.pathname === '/'
   const navVariants = {
-    hidden: { display: 'none', height: 0, opacity: 0 },
-    visible: { height: 40, opacity: 1 },
+    hidden: { display: 'none', opacity: 0 },
+    visible: { height: 'auto', opacity: 1 },
   }
 
   return (
@@ -39,7 +39,7 @@ export const Header = () => {
           initial={windowWidth <= 768 && !isMenuOpen && 'hidden'}
           animate={windowWidth <= 768 && isMenuOpen ? 'visible' : 'hidden'}
           variants={windowWidth <= 768 && navVariants}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 1 }}
         >
           <Link href="/">
             <a href="/">Home</a>
