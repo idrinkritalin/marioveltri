@@ -22,7 +22,7 @@ const App = ({ Component, pageProps }: AppProps) => {
         <title>Mario Veltri - Expert UI Artist</title>
         <meta
           name="description"
-          content="Versatile UX Artist with over 20 years of experience in several fields including:
+          content="Versatile UI Artist with over 20 years of experience in several fields including:
         Graphic Design, Animation, CGI and VFX."
         />
         <meta
