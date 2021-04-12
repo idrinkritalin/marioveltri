@@ -17,8 +17,8 @@ export const Footer = () => {
         </div>
         <div className={styles.contacts}>
           <h3>CONTACT ME</h3>
-          <a href="mailto:info@marioveltri.com?subject=marioveltri.com">
-            info@marioveltri.com
+          <a href="mailto:nekaris@gmail.com?subject=marioveltri.com">
+            nekaris@gmail.com
           </a>
           <div className={styles.icons}>
             <a
