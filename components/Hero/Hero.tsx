@@ -20,10 +20,11 @@ export const Hero = () => {
       />
       <Container additionalStyles={'fullFlex'}>
         <div className={styles.content}>
-          <h1>TAILORED DESIGN SOLUTIONS</h1>
+          <h1>Mario Veltri: TAILORED DESIGN SOLUTIONS</h1>
           <p className={styles.description}>
-            All services needed by yourself or your company to push your image
-            to the next level: logo, adv, webdesign, illustrations and so on…
+            Mario Veltri can provide all services needed by yourself or your
+            company to push your image to the next level: logo, adv, webdesign,
+            illustrations and so on…
           </p>
           <AnchorLink
             href="#projects"

@@ -10,15 +10,15 @@ export const Footer = () => {
         <div className={styles.text}>
           <h3>WHO YA GONNA CALL?</h3>
           <p>
-            Feel free to get in touch if you need an esteem, design
-            consultancies, workforce for your projects or if you want to hangout
-            for a beer, in any case you are more than welcome.
+            Feel free to get in touch if you need a quotation, design
+            consultancies, expert workforce for your projects, or if you want to
+            hang out for a beer, in any case you are more than welcome.
           </p>
         </div>
         <div className={styles.contacts}>
           <h3>CONTACT ME</h3>
-          <a href="mailto:nekaris@gmail.com?subject=marioveltri.com">
-            nekaris@gmail.com
+          <a href="mailto:info@marioveltri.com?subject=marioveltri.com">
+            info@marioveltri.com
           </a>
           <div className={styles.icons}>
             <a

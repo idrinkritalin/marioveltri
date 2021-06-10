@@ -12,6 +12,7 @@ export const About = () => {
         <div className={styles.bio}>
           <h3 className={styles.pre}>ABOUT ME</h3>
           <h2 className={styles.title}>Who I am and what I do</h2>
+          <p>Hi, I'm Mario Veltri!</p>
           <p>
             Whenever a recruiter asks me if I’m a generalist or a specialist I
             answer: "YES".
@@ -33,8 +34,7 @@ export const About = () => {
           <p>
             I love being productive and work in synergy with the team members. I
             love to find solutions outside the schemes and to overcome technical
-            limitations by using different knowledges from my areas of
-            expertise.
+            limitations by using different…
           </p>
           <p>
             I think the perfect Artist must not have any wall between his ideas
@@ -56,8 +56,8 @@ export const About = () => {
           <Image
             alt="Mario Veltri"
             src={`/mario_veltri.jpg`}
-            layout="fixed"
-            width={333}
+            layout="responsive"
+            width={300}
             height={500}
           />
         </div>
