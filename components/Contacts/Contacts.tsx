@@ -25,7 +25,7 @@ export const Contacts = () => {
         >
           <img src="/iconMail.svg" alt="Icon mail" />
           <h3 className={styles.text}>Write me here</h3>
-          <p className={styles.address}>info@matrioveltri.com</p>
+          <p className={styles.address}>info@marioveltri.com</p>
         </motion.a>
         <motion.a
           className={styles.card}
