@@ -34,7 +34,7 @@ export const About = () => {
           <p>
             I love being productive and work in synergy with the team members. I
             love to find solutions outside the schemes and to overcome technical
-            limitations by using different…
+            limitations by using different strategies.
           </p>
           <p>
             I think the perfect Artist must not have any wall between his ideas
