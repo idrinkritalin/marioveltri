@@ -21,11 +21,11 @@ export const Contacts = () => {
         <motion.a
           className={styles.card}
           whileHover={{ scale: 1.1 }}
-          href="mailto:info@marioveltri.com"
+          href="mailto:marioveltri.ui@gmail.com"
         >
           <img src="/iconMail.svg" alt="Icon mail" />
           <h3 className={styles.text}>Write me here</h3>
-          <p className={styles.address}>info@marioveltri.com</p>
+          <p className={styles.address}>marioveltri.ui@gmail.com</p>
         </motion.a>
         <motion.a
           className={styles.card}
