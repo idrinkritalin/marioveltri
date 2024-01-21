@@ -1,21 +1,20 @@
 import Image from 'next/image'
 import classnames from 'classnames'
-import { useViewportScroll, motion, useTransform } from 'framer-motion'
+import { useScroll, motion, useTransform } from 'framer-motion'
 import AnchorLink from 'react-anchor-link-smooth-scroll'
 import { Container } from '@components/Container/Container'
 import styles from './hero.module.scss'
 
 export const Hero = () => {
-  const { scrollY } = useViewportScroll()
+  const { scrollY } = useScroll()
   const y = useTransform(scrollY, [100, 800], [0, 200])
   return (
     <motion.section id="hero" className={styles.wrapper} style={{ y }}>
       <Image
         alt="Hero"
         src="/hero.jpg"
-        layout="fill"
         priority
-        objectFit="cover"
+        fill
         quality={70}
       />
       <Container additionalStyles={'fullFlex'}>

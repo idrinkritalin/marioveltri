@@ -24,7 +24,7 @@ export const Header = () => {
     <header id="header" className={styles.header}>
       <Container additionalStyles={styles.wrapper}>
         <div className={styles.logo}>
-          <Link href="/">
+          <Link legacyBehavior href="/">
             <a href="/">
               <h1 className="screenReader">Mario Veltri</h1>
               <IconLogo />
@@ -41,11 +41,11 @@ export const Header = () => {
           variants={windowWidth <= 768 && navVariants}
           transition={{ duration: 1 }}
         >
-          <Link href="/">
+          <Link legacyBehavior href="/">
             <a href="/">Home</a>
           </Link>
           {isHomePage && <AnchorLink href="#about">About</AnchorLink>}
-          <Link href="/portfolio">
+          <Link legacyBehavior href="/portfolio">
             <a
               href="/portfolio"
               className={classnames(

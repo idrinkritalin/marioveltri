@@ -56,9 +56,8 @@ export const About = () => {
           <Image
             alt="Mario Veltri"
             src={`/mario_veltri.jpg`}
-            layout="responsive"
-            width={300}
-            height={500}
+            width={450}
+            height={700}
           />
         </div>
       </Container>

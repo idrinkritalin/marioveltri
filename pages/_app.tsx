@@ -1,8 +1,5 @@
-import { useEffect } from 'react'
 import Head from 'next/head'
 import { AppProps } from 'next/app'
-import { analytics } from '@utils/googleAnalytics'
-import { useWindowLocation } from '@utils/useWindowLocation'
 import { Header } from '@components/Header/Header'
 import { Footer } from '@components/Footer/Footer'
 import { ScrollTop } from '@components/ScrollTop/ScrollTop'
@@ -10,14 +7,10 @@ import { GoogleFonts } from 'next-google-fonts'
 import '@styles/globals.scss'
 
 const App = ({ Component, pageProps }: AppProps) => {
-  const url = useWindowLocation().location
-  useEffect(() => {
-    analytics.page({ url })
-  }, [])
   return (
     <>
-      <GoogleFonts href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;800&display=swap" />
       <GoogleFonts href="https://fonts.googleapis.com/css2?family=Bitter&display=swap" />
+      <GoogleFonts href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;800&display=swap" />
       <Head>
         <title>Mario Veltri - Expert UI Artist</title>
         <meta
