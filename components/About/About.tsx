@@ -56,8 +56,8 @@ export const About = () => {
           <Image
             alt="Mario Veltri"
             src={`/mario_veltri.jpg`}
-            width={450}
-            height={700}
+            fill
+            style={{ objectFit: 'cover' }}
           />
         </div>
       </Container>

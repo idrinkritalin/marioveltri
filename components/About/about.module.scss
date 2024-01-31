@@ -20,6 +20,7 @@
 }
 
 .image {
+  position: relative;
   margin-top: 40px;
   flex-basis: 100%;
   text-align: center;
@@ -44,11 +45,16 @@
   .image {
     margin-top: 0;
     flex-basis: 40%;
+    height: 700px;
   }
 }
 
 @media (max-width: 768px) {
   .title {
     font-size: $h1-mob;
+  }
+
+  .image {
+    height: 500px;
   }
 }

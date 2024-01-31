@@ -1,10 +1,11 @@
 // import { useState } from 'react'
-import { motion/* , useScroll */ } from 'framer-motion'
+import { motion /* , useScroll */ } from 'framer-motion'
 import AnchorLink from 'react-anchor-link-smooth-scroll'
 import { IconArrowUp } from '@components/Icons/IconArrowUp'
 import styles from './scrollTop.module.scss'
 
 export const ScrollTop = () => {
+  // TODO: check
   // const [offsetY, setOffsetY] = useState(0)
   // const { scrollYProgress } = useScroll()
   // scrollYProgress.onChange((y) => setOffsetY(y))
