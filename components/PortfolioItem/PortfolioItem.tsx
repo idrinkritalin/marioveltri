@@ -16,7 +16,7 @@ export const PortfolioItem = ({ item }: PortfolioItemProps) => {
   const MAX_DESC_CHARACTERS = 100
   return (
     <div className={styles.item}>
-      <Link href={`/item/${item.id}`}>
+      <Link legacyBehavior href={`/item/${item.id}`}>
         <a
           className={classnames(!userAgent.isSafari && styles.marginFix)}
           href={`/item/${item.id}`}

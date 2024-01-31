@@ -13,7 +13,7 @@ export const Filters = ({ categories, activeCategory }: FiltersProps) => {
   const router = useRouter()
   return (
     <div className={styles.filters}>
-      <Link href="/portfolio">
+      <Link legacyBehavior href="/portfolio">
         <a
           className={classnames(
             router.pathname === '/portfolio'
@@ -26,7 +26,7 @@ export const Filters = ({ categories, activeCategory }: FiltersProps) => {
         </a>
       </Link>
       {categories.map((category, i) => (
-        <Link key={i} href={`/category/${category}`}>
+        <Link legacyBehavior key={i} href={`/category/${category}`}>
           <a
             className={classnames(
               activeCategory === category ? styles.isActive : styles.isNotActive

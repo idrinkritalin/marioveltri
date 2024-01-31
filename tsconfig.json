@@ -3,7 +3,11 @@
     "baseUrl": "./",
     "outDir": "dist",
     "target": "es5",
-    "lib": ["dom", "dom.iterable", "esnext"],
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     "allowJs": true,
     "skipLibCheck": true,
     "strict": false,
@@ -16,12 +20,28 @@
     "isolatedModules": true,
     "jsx": "preserve",
     "paths": {
-      "@utils/*": ["./utils/*"],
-      "@types": ["./types/index.ts"],
-      "@components/*": ["./components/*"],
-      "@styles/*": ["./styles/*"]
-    }
+      "@utils/*": [
+        "./utils/*"
+      ],
+      "@types": [
+        "./types/index.ts"
+      ],
+      "@components/*": [
+        "./components/*"
+      ],
+      "@styles/*": [
+        "./styles/*"
+      ]
+    },
+    "incremental": true
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", "definitions.d.ts"],
-  "exclude": ["node_modules"]
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    "definitions.d.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
 }
