@@ -1,10 +1,11 @@
 import { BLOCKS, INLINES } from '@contentful/rich-text-types'
 import { documentToHtmlString } from '@contentful/rich-text-html-renderer'
+import * as contentful from 'contentful'
 
 const space = process.env.CONTENTFUL_SPACE_ID
 const accessToken = process.env.CONTENTFUL_API_KEY
 
-const client = require('contentful').createClient({
+const client = contentful.createClient({
   space,
   accessToken,
 })
