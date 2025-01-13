@@ -19,8 +19,8 @@ export const About = () => {
           </p>
           <p>Yes, I have a skillset that may qualify me as a generalist.</p>
           <p>
-            Yes, I’m specialised in UI. A good UI artist needs to master a
-            synergy of skills.
+            Yes, I’m specialised in UI. A good Creative Director needs to master
+            a synergy of skills.
           </p>
           <p>
             My professional path has lead me thought many fields from publishing
