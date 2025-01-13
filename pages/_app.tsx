@@ -12,7 +12,7 @@ const App = ({ Component, pageProps }: AppProps) => {
       <GoogleFonts href="https://fonts.googleapis.com/css2?family=Bitter&display=swap" />
       <GoogleFonts href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;800&display=swap" />
       <Head>
-        <title>Mario Veltri - Expert UI Artist</title>
+        <title>Mario Veltri - Creative Director</title>
         <meta
           name="description"
           content="Mario Veltri is a versatile UI Artist with over 20 years of experience in several fields including: Graphic Design, Animation, CGI and VFX."
