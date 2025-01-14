@@ -14,36 +14,31 @@ export const About = () => {
           <h2 className={styles.title}>Who I am and what I do</h2>
           <p>Hi, I'm Mario Veltri!</p>
           <p>
-            Whenever a recruiter asks me if I’m a generalist or a specialist I
-            answer: "YES".
-          </p>
-          <p>Yes, I have a skillset that may qualify me as a generalist.</p>
-          <p>
-            Yes, I’m specialised in UI. A good UI artist needs to master a
-            synergy of skills.
+            With over 22 years of experience in design and creative direction,
+            my career spans art direction, publishing, illustration, 3D, graphic
+            design, CGI, UX/UI, video games, and VFX.
           </p>
           <p>
-            My professional path has lead me thought many fields from publishing
-            to illustration, 3D, graphic design, CG and VFX.
+            I’ve had the privilege of designing successful magazines,
+            contributing illustrations featured in international books and
+            publications, and leading a team of 16 as an art director.
           </p>
           <p>
-            I managed to learn from several disciplines, cause I’m very open
-            minded and I always looked for people better than me at something
-            and I always looked for schools where I could learn from everyone.
+            My open-minded approach drives me to learn from various disciplines
+            and seek out environments where I can grow by collaborating with
+            talented individuals.
           </p>
           <p>
-            I love being productive and work in synergy with the team members. I
-            love to find solutions outside the schemes and to overcome technical
-            limitations by using different strategies.
+            I thrive on productivity and teamwork, finding innovative solutions
+            to challenges and thinking beyond conventional boundaries.
           </p>
           <p>
-            I think the perfect Artist must not have any wall between his ideas
-            and his final result of his works, that’s something that can be
-            acquired with years of studies and discipline.
+            I believe a great creative leader bridges the gap between ideas and
+            execution—a skill honed through dedication and years of experience.
           </p>
           <p>
-            My motto is: “love what you do, do what you love and never stop
-            dreaming”.
+            My motto is: “love what you do, do what you love, and never stop
+            dreaming.”
           </p>
           <AnchorLink
             href="#contacts"
