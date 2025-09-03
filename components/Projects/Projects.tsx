@@ -9,7 +9,8 @@ export const Projects = ({ items }: PortfolioItems) => {
   const MAX_ITEMS = 6
   const shuffledItems = shuffleArray(items)
   return (
-    <section id="projects" className={styles.wrapper}>
+    <section id="projects" className={styles.wrapper} aria-labelledby="projects-heading">
+      <h2 id="projects-heading" className="sr-only">My Projects</h2>
       <Divider />
       <Masonry
         breakpointCols={{

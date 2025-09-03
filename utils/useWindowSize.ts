@@ -2,8 +2,8 @@ import { useState, useEffect } from 'react'
 
 export const useWindowSize = () => {
   const [windowSize, setWindowSize] = useState({
-    width: undefined,
-    height: undefined,
+    width: 1200, // Default to desktop size for SSR consistency
+    height: 800,
   })
 
   useEffect(() => {

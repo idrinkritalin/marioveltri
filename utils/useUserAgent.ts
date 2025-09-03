@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 
 export const useUserAgent = () => {
   const [isSafari, setIsSafari] = useState({
-    isSafari: false,
+    isSafari: false, // Default to false for SSR consistency
   })
 
   useEffect(() => {

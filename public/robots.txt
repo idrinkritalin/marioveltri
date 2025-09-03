@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://marioveltri.com/sitemap.xml
+
+# Disallow certain paths
+Disallow: /_next/
+Disallow: /api/
+Disallow: *.json$
+Disallow: /*?*
+
+# Allow specific important paths
+Allow: /portfolio
+Allow: /category/*
+Allow: /item/*

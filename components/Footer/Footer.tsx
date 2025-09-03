@@ -5,7 +5,7 @@ import styles from '../Footer/footer.module.scss'
 
 export const Footer = () => {
   return (
-    <footer className={styles.footer}>
+    <footer className={styles.footer} role="contentinfo">
       <Container additionalStyles={styles.wrapper}>
         <div className={styles.text}>
           <h3>WHO YA GONNA CALL?</h3>
@@ -22,14 +22,16 @@ export const Footer = () => {
           </a>
           <div className={styles.icons}>
             <a
-              aria-label="facebook link"
               href="https://www.facebook.com/theartofmarioveltri"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <IconFacebook additionalStyles={styles.icon} />
             </a>
             <a
-              aria-label="linkedin link"
               href="https://www.linkedin.com/in/marioveltri"
+              target="_blank"
+              rel="noopener noreferrer"
             >
               <IconLinkedin additionalStyles={styles.icon} />
             </a>
@@ -41,8 +43,8 @@ export const Footer = () => {
             <span aria-label="heart emoji" role="img">
               ❤️
             </span>{' '}
-            from <a href="http://www.idrinkritalin.it">idrinkritalin.it</a> -
-            Copyright © 2021 All rights reserved
+            from <a href="http://www.idrinkritalin.com">idrinkritalin.com</a> -
+            Copyright © 2025 All rights reserved
           </p>
         </div>
       </Container>

@@ -7,16 +7,17 @@ interface IconWrapperProps extends SVGAttributes<SVGElement> {
 
 export const IconWrapper = (props: IconWrapperProps) => {
   const { title, children, ...rest } = props
+  const titleText = Array.isArray(title) ? title.join(' ') : String(title)
   return (
     <svg
       focusable={false}
       xmlns="http://www.w3.org/2000/svg"
       fill="none"
       role="img"
-      aria-label={title}
+      aria-label={titleText}
       {...rest}
     >
-      <title>{title}</title>
+      <title>{titleText}</title>
       {children}
     </svg>
   )

@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 
 export const useWindowLocation = () => {
   const [location, setLocation] = useState({
-    location: undefined,
+    location: '', // Default to empty string for SSR consistency
   })
 
   useEffect(() => {
