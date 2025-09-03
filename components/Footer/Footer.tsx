@@ -26,7 +26,6 @@ export const Footer = () => {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Facebook
               <IconFacebook additionalStyles={styles.icon} />
             </a>
             <a
@@ -34,7 +33,6 @@ export const Footer = () => {
               target="_blank"
               rel="noopener noreferrer"
             >
-              LinkedIn
               <IconLinkedin additionalStyles={styles.icon} />
             </a>
           </div>
