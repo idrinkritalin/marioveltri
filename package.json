@@ -67,8 +67,8 @@
     ]
   },
   "engines": {
-    "node": "v18.20.4",
-    "npm": "10.7.0"
+    "node": "22.x",
+    "npm": "10.x"
   },
   "browserslist": [
     "last 1 version, >1%"

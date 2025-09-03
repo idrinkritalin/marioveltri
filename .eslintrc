@@ -16,7 +16,8 @@
     "prettier",
     "plugin:@typescript-eslint/eslint-recommended",
     "plugin:@typescript-eslint/recommended",
-    "plugin:jsx-a11y/recommended"
+    "plugin:jsx-a11y/recommended",
+    "next/core-web-vitals"
   ],
   "settings": {
     "react": {
@@ -28,6 +29,8 @@
     "react/react-in-jsx-scope": 0,
     "@typescript-eslint/no-var-requires": 0,
     "react/prop-types": 0,
-   "@typescript-eslint/no-explicit-any": 0
+    "@typescript-eslint/no-explicit-any": 0,
+    "@next/next/no-img-element": "warn",
+    "@next/next/no-html-link-for-pages": "warn"
   }
 }
