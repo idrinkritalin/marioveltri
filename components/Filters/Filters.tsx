@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { useRouter } from 'next/router'
+import { useState, useEffect } from 'react'
 import classnames from 'classnames'
 import styles from './filters.module.scss'
 import { Categories } from '@types'
@@ -11,30 +12,33 @@ interface FiltersProps {
 
 export const Filters = ({ categories, activeCategory }: FiltersProps) => {
   const router = useRouter()
+  const [isPortfolioPage, setIsPortfolioPage] = useState(false) // Default to false for SSR consistency
+  
+  useEffect(() => {
+    setIsPortfolioPage(router.pathname === '/portfolio')
+  }, [router.pathname])
+  
   return (
     <div className={styles.filters}>
-      <Link legacyBehavior href="/portfolio">
-        <a
-          className={classnames(
-            router.pathname === '/portfolio'
-              ? styles.isActive
-              : styles.isNotActive
-          )}
-          href="/portfolio"
-        >
-          all
-        </a>
+      <Link 
+        href="/portfolio"
+        className={classnames(
+          isPortfolioPage
+            ? styles.isActive
+            : styles.isNotActive
+        )}
+      >
+        all
       </Link>
       {categories.map((category, i) => (
-        <Link legacyBehavior key={i} href={`/category/${category}`}>
-          <a
-            className={classnames(
-              activeCategory === category ? styles.isActive : styles.isNotActive
-            )}
-            href={`/category/${category}`}
-          >
-            {category}
-          </a>
+        <Link 
+          key={i} 
+          href={`/category/${category}`}
+          className={classnames(
+            activeCategory === category ? styles.isActive : styles.isNotActive
+          )}
+        >
+          {category}
         </Link>
       ))}
     </div>

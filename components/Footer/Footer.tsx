@@ -5,7 +5,7 @@ import styles from '../Footer/footer.module.scss'
 
 export const Footer = () => {
   return (
-    <footer className={styles.footer}>
+    <footer className={styles.footer} role="contentinfo">
       <Container additionalStyles={styles.wrapper}>
         <div className={styles.text}>
           <h3>WHO YA GONNA CALL?</h3>
@@ -22,15 +22,19 @@ export const Footer = () => {
           </a>
           <div className={styles.icons}>
             <a
-              aria-label="facebook link"
               href="https://www.facebook.com/theartofmarioveltri"
+              target="_blank"
+              rel="noopener noreferrer"
             >
+              Facebook
               <IconFacebook additionalStyles={styles.icon} />
             </a>
             <a
-              aria-label="linkedin link"
               href="https://www.linkedin.com/in/marioveltri"
+              target="_blank"
+              rel="noopener noreferrer"
             >
+              LinkedIn
               <IconLinkedin additionalStyles={styles.icon} />
             </a>
           </div>

@@ -7,6 +7,7 @@ import {
 import { useRouter } from 'next/router'
 import { useWindowLocation } from '@utils/useWindowLocation'
 import Head from 'next/head'
+import Image from 'next/image'
 import { Container } from '@components/Container/Container'
 import {
   EmailShareButton,
@@ -42,22 +43,38 @@ const ItemPage = ({ fields }: PortfolioItem) => {
   return (
     <>
       <Head>
-        <title>{title}</title>
-        <meta name="description" content={formattedDescription} />
-        <meta property="og:title" content={title} />
+        <title>{Array.isArray(title) ? title.join(' ') : String(title)} - Mario Veltri Portfolio | Creative Director</title>
+        <meta name="description" content={`${formattedDescription} - A creative project by Mario Veltri, Creative Director specializing in UI/UX design, graphic design, and animation.`} />
+        <meta name="keywords" content={`${String(title)}, Mario Veltri, creative project, ${client ? client + ', ' : ''}UI/UX design, graphic design, animation, portfolio project`} />
+        <link rel="canonical" href={`https://marioveltri.com/item/${router.query.id}`} />
+        <meta name="robots" content="index, follow" />
+        
+        {/* Enhanced Open Graph */}
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content={`${String(title)} - Mario Veltri Portfolio`} />
         <meta property="og:description" content={formattedDescription} />
-        <meta property="og:image" content={coverImage.fields.file.url} />
-        <meta property="og:url" content={router.pathname} />
-        <meta property="twitter:card" content="summary_large_image" />
-        <meta property="twitter:url" content={router.pathname} />
-        <meta property="twitter:title" content={title} />
-        <meta property="twitter:description" content={formattedDescription} />
-        <meta property="twitter:image" content={coverImage.fields.file.url} />
+        <meta property="og:image" content={`https:${coverImage.fields.file.url}`} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={`${String(title)} - Creative project by Mario Veltri`} />
+        <meta property="og:url" content={`https://marioveltri.com/item/${router.query.id}`} />
+        <meta property="og:site_name" content="Mario Veltri Portfolio" />
+        <meta property="article:author" content="Mario Veltri" />
+        {client && <meta property="article:tag" content={client} />}
+        
+        {/* Enhanced Twitter Card */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={`${String(title)} - Mario Veltri Portfolio`} />
+        <meta name="twitter:description" content={formattedDescription} />
+        <meta name="twitter:image" content={`https:${coverImage.fields.file.url}`} />
+        <meta name="twitter:image:alt" content={`${String(title)} - Creative project by Mario Veltri`} />
+        <meta name="twitter:creator" content="@marioveltri" />
+        <meta name="twitter:site" content="@marioveltri" />
       </Head>
-      <main>
+      <main id="main">
         <Container additionalStyles={styles.item}>
           <div className={styles.title}>
-            <h1>{title}</h1>
+            <h1>{String(title)}</h1>
             <p>{formattedDescription}</p>
           </div>
           {video ? (
@@ -65,10 +82,19 @@ const ItemPage = ({ fields }: PortfolioItem) => {
               <source src={video.fields.file.url} type="video/mp4" />
             </video>
           ) : (
-            <img
+            <Image
               className={styles.image}
-              alt={title}
-              src={image.fields.file.url}
+              alt={String(title)}
+              src={`https:${image.fields.file.url}`}
+              width={1200}
+              height={800}
+              priority
+              sizes="100vw"
+              style={{
+                width: '100%',
+                height: 'auto',
+                objectFit: 'cover',
+              }}
             />
           )}
           <div className={styles.text}>

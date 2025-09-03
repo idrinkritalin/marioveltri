@@ -1,5 +1,4 @@
 import { fetchPortfolioCategory } from '@utils/contentful'
-import { useRouter } from 'next/router'
 import Head from 'next/head'
 import { Container } from '@components/Container/Container'
 import { Filters } from '@components/Filters/Filters'
@@ -15,30 +14,46 @@ interface CategoryPageProps {
 }
 
 const CategoryPage = ({ items, category }: CategoryPageProps) => {
-  const router = useRouter()
-  const { fields } = items[0]
   return (
     <>
       <Head>
-        <title>Portfolio / {category.toUpperCase()}</title>
-        <meta property="og:title" content={fields.title} />
-        <meta
-          property="og:description"
-          content={fields.description.content[0].content.value}
+        <title>{(Array.isArray(category) ? category[0] : String(category)).toUpperCase()} Portfolio - Mario Veltri | Creative Director</title>
+        <meta 
+          name="description" 
+          content={`Explore Mario Veltri's ${category} portfolio featuring professional ${category} projects. Creative Director with 20+ years of experience in digital design.`} 
         />
-        <meta property="og:image" content={fields.coverImage.fields.file.url} />
-        <meta property="og:url" content={router.pathname} />
-        <meta property="twitter:card" content="summary_large_image" />
-        <meta property="twitter:url" content={router.pathname} />
-        <meta property="twitter:title" content={fields.title} />
-        <meta
-          property="twitter:description"
-          content={fields.description.content[0].content.value}
+        <meta 
+          name="keywords" 
+          content={`Mario Veltri ${category}, ${category} portfolio, ${category} projects, creative director ${category}, professional ${category} design`} 
         />
-        <meta
-          property="twitter:image"
-          content={fields.coverImage.fields.file.url}
-        />
+        <link rel="canonical" href={`https://marioveltri.com/category/${category}`} />
+        <meta name="robots" content="index, follow" />
+        
+        {/* Open Graph for Category */}
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={`${category.toUpperCase()} Portfolio - Mario Veltri`} />
+        <meta property="og:description" content={`Professional ${category} projects by Mario Veltri, Creative Director specializing in digital design and animation.`} />
+        <meta property="og:url" content={`https://marioveltri.com/category/${category}`} />
+        <meta property="og:site_name" content="Mario Veltri Portfolio" />
+        {items.length > 0 && (
+          <>
+            <meta property="og:image" content={`https:${items[0].fields.coverImage.fields.file.url}`} />
+            <meta property="og:image:alt" content={`${category} portfolio by Mario Veltri`} />
+          </>
+        )}
+        
+        {/* Twitter Card for Category */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={`${category.toUpperCase()} Portfolio - Mario Veltri`} />
+        <meta name="twitter:description" content={`Professional ${category} projects by Mario Veltri, Creative Director.`} />
+        {items.length > 0 && (
+          <>
+            <meta name="twitter:image" content={`https:${items[0].fields.coverImage.fields.file.url}`} />
+            <meta name="twitter:image:alt" content={`${category} portfolio by Mario Veltri`} />
+          </>
+        )}
+        <meta name="twitter:creator" content="@marioveltri" />
+        <meta name="twitter:site" content="@marioveltri" />
       </Head>
       <main className={styles.portfolio}>
         <Container additionalStyles={styles.wrapper}>
@@ -72,7 +87,8 @@ const CategoryPage = ({ items, category }: CategoryPageProps) => {
 
 export const getStaticProps: GetStaticProps = async (content) => {
   const { category } = content.params
-  const res = await fetchPortfolioCategory(category as Categories)
+  const categoryString = Array.isArray(category) ? category[0] : category
+  const res = await fetchPortfolioCategory(categoryString as Categories)
   const items = await res.map((item) => {
     return {
       id: item.sys.id,
@@ -83,7 +99,7 @@ export const getStaticProps: GetStaticProps = async (content) => {
   return {
     props: {
       items,
-      category,
+      category: categoryString,
     },
   }
 }

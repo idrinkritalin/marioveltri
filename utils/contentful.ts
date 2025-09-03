@@ -1,4 +1,4 @@
-import { BLOCKS, INLINES } from '@contentful/rich-text-types'
+import { BLOCKS, INLINES, Document } from '@contentful/rich-text-types'
 import { documentToHtmlString } from '@contentful/rich-text-html-renderer'
 import * as contentful from 'contentful'
 
@@ -62,5 +62,5 @@ const options = {
   },
 }
 
-export const formatDescription = (description) =>
+export const formatDescription = (description: any): string =>
   documentToHtmlString(description, options)

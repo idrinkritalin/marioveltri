@@ -68,6 +68,7 @@ export const HeaderMenu = ({
         preserveAspectRatio="none"
         width={width}
         height={height}
+        aria-hidden="true"
         {...props}
       >
         <motion.line

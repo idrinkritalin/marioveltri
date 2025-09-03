@@ -15,6 +15,25 @@ class AppDocument extends Document {
     return (
       <Html lang="en">
         <Head>
+          {/* Google Fonts */}
+          <link
+            rel="preconnect"
+            href="https://fonts.googleapis.com"
+          />
+          <link
+            rel="preconnect"
+            href="https://fonts.gstatic.com"
+            crossOrigin=""
+          />
+          <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Bitter&display=swap"
+          />
+          <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;800&display=swap"
+          />
+          {/* Favicon and PWA icons */}
           <link
             rel="apple-touch-icon"
             sizes="180x180"

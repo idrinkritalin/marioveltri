@@ -12,7 +12,7 @@ import { PortfolioItems } from '@types'
 
 const Home = ({ items }: PortfolioItems) => {
   return (
-    <main>
+    <main id="main">
       <Hero />
       <Services />
       <About />

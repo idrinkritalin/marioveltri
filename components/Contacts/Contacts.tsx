@@ -1,5 +1,6 @@
 import classnames from 'classnames'
 import { motion } from 'framer-motion'
+import Image from 'next/image'
 import { Container } from '@components/Container/Container'
 import styles from './contacts.module.scss'
 
@@ -14,7 +15,7 @@ export const Contacts = () => {
           target="_blank"
           rel="noreferrer"
         >
-          <img src="/iconBeer.svg" alt="Icon beer" />
+          <Image src="/iconBeer.svg" alt="Icon beer" width={32} height={32} />
           <h3 className={styles.text}>Where I am</h3>
           <p className={styles.address}>Munich / Germany</p>
         </motion.a>
@@ -23,7 +24,7 @@ export const Contacts = () => {
           whileHover={{ scale: 1.1 }}
           href="mailto:marioveltri.ui@gmail.com"
         >
-          <img src="/iconMail.svg" alt="Icon mail" />
+          <Image src="/iconMail.svg" alt="Icon mail" width={32} height={32} />
           <h3 className={styles.text}>Write me here</h3>
           <p className={styles.address}>marioveltri.ui@gmail.com</p>
         </motion.a>
@@ -34,7 +35,7 @@ export const Contacts = () => {
           target="_blank"
           rel="noreferrer"
         >
-          <img src="/iconLinkedin.svg" alt="Icon linkedin" />
+          <Image src="/iconLinkedin.svg" alt="Icon linkedin" width={32} height={32} />
           <h3 className={styles.text}>LinkedIn</h3>
           <p className={styles.address}>linkedin.com/in/marioveltri</p>
         </motion.a>
