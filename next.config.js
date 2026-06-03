@@ -7,6 +7,15 @@ const nextConfiguration = {
     CONTENTFUL_SPACE_ID: process.env.CONTENTFUL_SPACE_ID,
     CONTENTFUL_API_KEY: process.env.CONTENTFUL_API_KEY,
   },
+  async redirects() {
+    return [
+      {
+        source: '/:path*',
+        destination: 'https://mario-veltri-entertainment.lovable.app/:path*',
+        permanent: true,
+      },
+    ]
+  },
   pageExtensions: ['ts', 'tsx'],
   images: {
     remotePatterns: [
